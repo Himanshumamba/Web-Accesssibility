@@ -5,17 +5,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>How to Test Website Accessibility Manually | Web Accessibility Guide</title>
-  <meta name="description" content="Learn how to manually test website accessibility with keyboard navigation, headings, labels, alt text, contrast, screen reader checks, and user flow review.">
+  <meta name="description" content="Use this manual website accessibility testing checklist to check keyboard access, headings, forms, images, contrast, and screen reader behavior—and record what to fix.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://websiteaccessibilityfix.com/blog/how-to-test-website-accessibility-manually.html">
   <meta property="og:title" content="How to Test Website Accessibility Manually">
-  <meta property="og:description" content="Learn how to manually test website accessibility with keyboard navigation, headings, labels, alt text, contrast, screen reader checks, and user flow review.">
+  <meta property="og:description" content="Use this manual website accessibility testing checklist to check keyboard access, headings, forms, images, contrast, and screen reader behavior—and record what to fix.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://websiteaccessibilityfix.com/blog/how-to-test-website-accessibility-manually.html">
   <script defer src="../analytics.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css?v=20261124-10">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Test Website Accessibility Manually","description":"Learn how to manually test website accessibility with keyboard navigation, headings, labels, alt text, contrast, screen reader checks, and user flow review.","datePublished":"2026-06-04","mainEntityOfPage":"https://websiteaccessibilityfix.com/blog/how-to-test-website-accessibility-manually.html","publisher":{"@type":"Organization","name":"Website Accessibility Fix","url":"https://websiteaccessibilityfix.com/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"How to Test Website Accessibility Manually","description":"Use this manual website accessibility testing checklist to check keyboard access, headings, forms, images, contrast, and screen reader behavior—and record what to fix.","datePublished":"2026-06-04","mainEntityOfPage":"https://websiteaccessibilityfix.com/blog/how-to-test-website-accessibility-manually.html","publisher":{"@type":"Organization","name":"Website Accessibility Fix","url":"https://websiteaccessibilityfix.com/"}}</script>
 </head>
 <body class="site-page">
   <header class="site-header">
@@ -41,11 +41,28 @@
         <time datetime="2026-06-04">2026-06-04</time>
         <span>7 min read</span>
       </div>
-      <p class="section-intro">Learn how to manually test website accessibility with keyboard navigation, headings, labels, alt text, contrast, screen reader checks, and user flow review.</p>
-      <p>Manual accessibility testing helps catch issues that automated scans miss. Start by choosing a real user path, such as opening the menu, reading a service page, filling out a form, and submitting a request.</p>
-      <p>Test the path with only the keyboard. Watch for missing focus indicators, skipped controls, menus that do not open, popups that trap focus, and buttons that cannot be activated.</p>
-      <p>Then review page structure. Check that headings describe the page, links are meaningful, images have appropriate alt text, forms have labels, and error messages explain how to fix problems.</p>
-      <p>Manual testing is a core part of my <a href="../wcag-accessibility-audit.html">WCAG accessibility audit service</a> because it reflects real usability better than automated scores alone.</p>
+      <p class="section-intro">Use this manual website accessibility testing checklist to check keyboard access, headings, forms, images, contrast, and screen reader behavior—and record what to fix.</p>
+      <h2>What Manual Accessibility Testing Can Find</h2>
+      <p>Automated scans can help identify some code-level issues, but they cannot judge every page in context. A manual review lets you test whether people can understand content, operate controls, and complete real tasks. Use both approaches; neither a clean scan nor a short manual check alone proves that a site conforms to WCAG.</p>
+      <h2>1. Choose a Page and User Task</h2>
+      <p>Start with one important page and a task a visitor needs to complete, such as finding a product, opening the main navigation, or sending a contact request. Include the steps before and after the main action. Record the page URL, browser, device, and task so you can repeat the test after changes.</p>
+      <h2>2. Test the Page with a Keyboard</h2>
+      <p>Unplug the mouse or use keyboard-only navigation. Press Tab and Shift+Tab to move through controls, Enter to follow links, Space to activate buttons and checkboxes, and Escape to close dialogs where supported.</p>
+      <ul><li>Can you see which control has focus at every step?</li><li>Does focus move in a sensible order and stay visible below sticky headers?</li><li>Can you open and close menus, dialogs, and custom controls without a pointer?</li><li>Can you leave every component and continue through the task without getting trapped?</li></ul>
+      <p>For a more detailed keyboard-only procedure, follow the <a href="../blog/keyboard-navigation-accessibility-checklist.html">keyboard accessibility checklist</a>.</p>
+      <h2>3. Check Headings, Links, and Page Structure</h2>
+      <p>Read the page using its headings and links, not just its visual layout. Headings should describe the sections beneath them and follow a meaningful hierarchy. Link text should make sense out of context; replace vague labels such as “click here” when the destination is not clear.</p>
+      <h2>4. Complete Forms and Check Error Messages</h2>
+      <p>Submit a form with required fields empty, enter an invalid value, and then correct it. Confirm each field has a programmatic label, instructions are available before input, errors identify the affected field and explain how to fix it, and keyboard focus or an announcement makes the error easy to find.</p>
+      <h2>5. Review Images and Color Contrast</h2>
+      <p>Check whether informative images have alternatives that convey their purpose, decorative images are ignored by assistive technology, and image-only links describe their destination. Check text, links, controls, and focus indicators against their backgrounds; do not rely on color alone to communicate status. A <a href="../wcag-contrast-checker.html">contrast checker</a> can help measure color pairs, but you still need to review the page in context.</p>
+      <h2>6. Check Zoom and Narrow Screens</h2>
+      <p>Increase browser zoom to 200% and check the page at a narrow viewport. Text and controls should remain available without overlapping or being clipped, and users should not need to scroll in two directions to read ordinary page content. Check that menus, dialogs, and forms still work at the larger size.</p>
+      <h2>7. Try a Screen Reader on Key Tasks</h2>
+      <p>Use a screen reader available on your platform, such as NVDA on Windows or VoiceOver on Apple devices, to spot-check the same task. Listen for useful page and control names, form labels, state changes, and error announcements. A short spot-check is not a substitute for testing the full range of assistive technologies your audience uses.</p>
+      <h2>8. Record Findings and Retest</h2>
+      <p>For each issue, note the page and control, the steps to reproduce it, what happened, what you expected, and who is blocked or delayed. After a fix, repeat the same task with the same input and device, then check nearby interactions for regressions. Use the <a href="../accessibility-checker.html">free accessibility self-check</a> as a supplement for common detectable issues.</p>
+      <p>Manual checks are one part of a broader review. If you need prioritized findings and remediation guidance, learn about a <a href="../wcag-accessibility-audit.html">manual WCAG accessibility audit</a>.</p>
       <ul class="tag-list article-tags" aria-label="Article topics"><li>Manual Testing</li><li>Accessibility Testing</li><li>WCAG</li></ul>
       <div class="article-cta card">
         <h2>Need help fixing an accessibility issue?</h2>
