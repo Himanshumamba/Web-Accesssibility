@@ -394,3 +394,17 @@
   from = "/blog/wordpress-accessibility-issues-and-how-to-fix-them"
   to = "/blog/wordpress-accessibility-issues-and-how-to-fix-them.html"
   status = 301
+
+# ============================================================
+# Canonical Extensionless -> .html 301 Redirects
+# ============================================================
+
+[[redirects]]
+  from = "/blog/ada-demand-letter-website-audit-and-remediation-guide"
+  to = "/blog/ada-demand-letter-website-audit-and-remediation-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/section-508-and-vpat-accessibility-audit-guide"
+  to = "/blog/section-508-and-vpat-accessibility-audit-guide.html"
+  status = 301

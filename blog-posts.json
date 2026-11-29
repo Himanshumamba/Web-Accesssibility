@@ -1,5 +1,108 @@
 [
   {
+    "id": "section-508-and-vpat-accessibility-audit-guide-2026-11-30",
+    "slug": "section-508-and-vpat-accessibility-audit-guide",
+    "title": "Section 508 Compliance & VPAT (ACR) Guide for US Businesses",
+    "date": "2026-11-30",
+    "excerpt": "Selling software or web services to US federal agencies, schools, or enterprise buyers? Learn how Section 508 maps to WCAG 2.0/2.2 AA and what you need before completing a VPAT / ACR.",
+    "readTime": "8 min read",
+    "tags": [
+      "Section 508",
+      "VPAT",
+      "WCAG",
+      "US Government",
+      "SaaS Accessibility"
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "What Is Section 508 and Who Needs It?"
+      },
+      "Section 508 of the Rehabilitation Act requires US federal agencies—and the vendors, SaaS companies, contractors, and universities that sell digital products or websites to them—to ensure their electronic and information technology is accessible to people with disabilities.",
+      "In practice, Revised Section 508 incorporates **WCAG 2.0 Level A and Level AA** success criteria as its core technical standard for websites, web applications, and PDFs (with many US buyers now requesting WCAG 2.1 or 2.2 AA alignment as well).",
+      {
+        "type": "h2",
+        "text": "What Is a VPAT / Accessibility Conformance Report (ACR)?"
+      },
+      "A Voluntary Product Accessibility Template (VPAT) is the standardized document used in US procurement to report how well a website or software product conforms to Section 508 and WCAG. Once filled out, the completed document is called an **Accessibility Conformance Report (ACR)**.",
+      {
+        "type": "ul",
+        "items": [
+          "Supports: The functionality meets the criterion without known defects.",
+          "Partially Supports: Some functionality meets the criterion, with specific documented gaps.",
+          "Does Not Support: Most functionality does not meet the criterion.",
+          "Not Applicable: The criterion is not relevant to the product (for example, audio captions if there is no audio/video)."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Why You Should Audit and Remediate Before Filling Out a VPAT"
+      },
+      "Procurement teams verify VPAT claims. Submitting an inaccurate ACR—or running only an automated scanner—often leads to failed security/accessibility reviews or lost contracts. Conducting a <a href=\"wcag-accessibility-audit.html\">manual WCAG audit</a> and fixing high-impact keyboard, screen-reader, form, and contrast barriers first puts your product in a much stronger position.",
+      {
+        "type": "h2",
+        "text": "Get Help Preparing Your Site or Web App for Section 508"
+      },
+      "Whether you need pre-VPAT manual testing, React/Next.js or WordPress remediation, or PDF document fixes, review our <a href=\"services.html\">accessibility services</a> or <a href=\"contact.html\">request a scope discussion</a>."
+    ]
+  },
+  {
+    "id": "ada-demand-letter-website-audit-and-remediation-guide-2026-11-30",
+    "slug": "ada-demand-letter-website-audit-and-remediation-guide",
+    "title": "Received an ADA Website Demand Letter? Step-by-Step Remediation Guide",
+    "date": "2026-11-30",
+    "excerpt": "Practical steps for US business owners who received an ADA Title III website accessibility demand letter—how to audit cited pages, fix code barriers fast, and document remediation.",
+    "readTime": "9 min read",
+    "tags": [
+      "ADA Compliance",
+      "ADA Demand Letter",
+      "WCAG 2.2",
+      "US Business",
+      "Remediation"
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "First: Don't Panic—and Don't Rely on a Quick Overlay Widget"
+      },
+      "If your US business or ecommerce store just received an ADA Title III website accessibility demand letter, your first instinct might be to install a one-click JavaScript accessibility widget. Avoid that shortcut: plaintiffs' attorneys and accessibility auditors routinely test with real screen readers and keyboards, and overlays leave underlying code barriers intact.",
+      "Instead, you need a fast, documented plan: **audit the cited user journeys, fix the underlying HTML/CSS/ARIA issues in code, and retest to verify resolution**—alongside your legal counsel.",
+      {
+        "type": "h2",
+        "text": "5 Immediate Steps After Receiving an ADA Website Demand Letter"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Share the letter with your attorney immediately and note any response deadlines.",
+          "Preserve a baseline record of your site and commission a <a href=\"wcag-accessibility-audit.html\">manual WCAG 2.2 Level AA audit</a> covering the homepage, navigation, forms, and checkout flows.",
+          "Prioritize Critical & Serious barriers first—especially keyboard traps, unlabeled form fields, missing checkout labels, broken image alt text, and low color contrast.",
+          "Implement <a href=\"website-accessibility-remediation.html\">code-level remediation</a> directly in your Shopify, WordPress, Webflow, or custom codebase rather than patching with overlays.",
+          "Retest every fixed interaction with NVDA, JAWS, VoiceOver, and keyboard-only navigation, and keep a dated remediation log."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "The Most Commonly Cited ADA Title III Website Violations in the US"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Missing alternative text on product photos, banners, and linked icons.",
+          "Keyboard users unable to open dropdown menus, close promo popups, or complete checkout.",
+          "Contact, login, and checkout inputs missing programmatic `<label>` tags or accessible error messages.",
+          "Low text-to-background contrast failing the 4.5:1 WCAG AA threshold.",
+          "Untagged PDFs (menus, brochures, policy documents) that screen readers cannot read."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Need Rapid US ADA Audit & Remediation Support?"
+      },
+      "I work directly with US small businesses, ecommerce brands, and agencies with **EST & PST business-hours overlap**. Explore our <a href=\"ada-website-compliance.html\">ADA website compliance support</a>, view <a href=\"pricing.html\">structured pricing</a>, or <a href=\"contact.html\">contact me for a priority review</a>."
+    ]
+  },
+  {
     "id": "accessibility-overlays-vs-manual-wcag-audit-2026-11-29",
     "slug": "accessibility-overlays-vs-manual-wcag-audit",
     "title": "Accessibility Overlays vs. Manual WCAG Audits: What Actually Works",
