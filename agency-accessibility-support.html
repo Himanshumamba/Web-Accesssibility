@@ -13,7 +13,7 @@
   <link rel="canonical" href="https://websiteaccessibilityfix.com/agency-accessibility-support.html">
   <script defer src="analytics.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261124-8">
+  <link rel="stylesheet" href="style.css?v=20261129-1">
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -54,6 +54,22 @@
         <a class="btn btn-secondary" href="selected-work.html">See Anonymized Work</a>
       </div>
       <p><strong>48 completed Upwork jobs.</strong> <a href="https://www.upwork.com/freelancers/himanshup72" target="_blank" rel="noopener noreferrer">Read client feedback</a>.</p>
+    </section>
+
+    <section class="section agency-video-section" aria-labelledby="agency-video-title">
+      <h2 id="agency-video-title">Agency-Level Website Accessibility Audits Without Agency Prices</h2>
+      <p>Watch an overview of my agency accessibility support. Activate the preview to load and play the video; captions can be enabled in the player when available.</p>
+      <div class="agency-video">
+        <button class="agency-video-preview" type="button" aria-label="Play video: Agency-Level Website Accessibility Audits Without Agency Prices">
+          <img src="https://i.ytimg.com/vi/yvNPORtHyrI/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+          <span class="agency-video-play-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M8 5v14l11-7z" fill="currentColor"></path>
+            </svg>
+          </span>
+        </button>
+      </div>
+      <p><a href="https://youtu.be/yvNPORtHyrI" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></p>
     </section>
 
     <section class="section">
@@ -169,6 +185,21 @@
     document.addEventListener('DOMContentLoaded', () => {
       const form = document.getElementById('agencyInquiryForm');
       const message = document.getElementById('agencyInquiryMessage');
+      const videoPreview = document.querySelector('.agency-video-preview');
+
+      if (videoPreview) {
+        videoPreview.addEventListener('click', () => {
+          const video = document.createElement('iframe');
+          video.src = 'https://www.youtube-nocookie.com/embed/yvNPORtHyrI?autoplay=1&rel=0&cc_load_policy=1';
+          video.title = 'Agency-Level Website Accessibility Audits Without Agency Prices';
+          video.allow = 'accelerometer; autoplay; encrypted-media; picture-in-picture';
+          video.referrerPolicy = 'strict-origin-when-cross-origin';
+          video.allowFullscreen = true;
+          video.className = 'agency-video-frame';
+          videoPreview.replaceWith(video);
+          video.focus();
+        });
+      }
 
       form.addEventListener('submit', async (event) => {
         event.preventDefault();
