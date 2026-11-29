@@ -257,6 +257,7 @@
     "body": [
       "WordPress accessibility issues often come from themes, plugins, page builders, and content editing habits. A site can look polished while still being hard to use with a keyboard or screen reader.",
       "Start with the theme. Check headings, menu behavior, focus indicators, button names, contrast, and mobile navigation. Then test plugins such as forms, popups, sliders, appointment tools, and ecommerce add-ons.",
+      "If theme or plugin barriers need hands-on remediation, review my <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes for themes, plugins, and WooCommerce</a>.",
       "Content matters too. Add meaningful alt text, avoid vague links, use headings in order, and make sure PDFs or downloads are accessible. Page builders can create layout-heavy pages that need careful review.",
       "For help with theme, plugin, and content fixes, visit my <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> page."
     ]
@@ -276,6 +277,7 @@
     "body": [
       "To make a WordPress website more ADA accessible, start with WCAG-based testing. Automated plugins can help find issues, but they cannot fully verify real keyboard access, screen reader usability, or form behavior.",
       "Choose an accessibility-ready theme when possible, then test the actual pages you publish. Many problems appear after adding page builder sections, sliders, popups, forms, and third-party embeds.",
+      "For practical help correcting these theme, plugin, and form barriers, see the <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility remediation service</a>.",
       "Fix the essentials first: labels, headings, alt text, color contrast, focus styles, descriptive links, accessible menus, and form errors. Then retest the key user journeys.",
       "If your WordPress site needs hands-on help, see <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> or <a href=\"contact.html\">send your website for review</a>."
     ]
@@ -673,6 +675,99 @@
       "Many accessibility projects slow down because teams jump into fixes before they understand the full pattern of issues across the site. A structured audit reduces that confusion and turns scattered bugs into a prioritized plan.",
       "The most useful audits show severity, affected user groups, and examples that developers can actually act on. That makes engineering handoff easier and keeps accessibility work from being pushed aside as vague cleanup.",
       "When businesses treat accessibility as a practical quality issue instead of a last-minute compliance task, they usually fix more meaningful barriers in less time."
+    ]
+  },
+  {
+    "id": "ecommerce-accessibility-checklist-shopify-2026-11-29",
+    "slug": "ecommerce-accessibility-checklist-shopify",
+    "title": "Ecommerce Accessibility Checklist for Shopify Stores",
+    "date": "2026-11-29",
+    "excerpt": "Use this practical ecommerce accessibility checklist for Shopify to review product discovery, product pages, cart and checkout, keyboard access, forms, images, and mobile layouts.",
+    "readTime": "8 min read",
+    "tags": [
+      "Ecommerce Accessibility",
+      "Shopify",
+      "Accessibility Checklist",
+      "WCAG 2.2"
+    ],
+    "body": [
+      "A Shopify store can look polished and still create barriers when someone searches for a product, chooses a variant, adds it to a cart, or completes checkout. Use this ecommerce accessibility checklist to review the full shopping journey—not just the homepage or an automated scan. It is a practical starting point, not a certification or guarantee of legal compliance.",
+      {
+        "type": "h2",
+        "text": "1. Choose representative store journeys"
+      },
+      "Test a small set of pages and tasks that represent how customers shop. Include the homepage, a collection with filters, a product with variants, the cart, checkout, search results, and account or contact forms if your store uses them. Check desktop and mobile layouts, and repeat the same tasks after theme, app, or content changes.",
+      {
+        "type": "h2",
+        "text": "2. Make product discovery work for everyone"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Use clear page titles and a logical heading structure so customers can understand and navigate collection pages.",
+          "Give search fields, filter controls, sort menus, and pagination visible labels and meaningful accessible names.",
+          "Make filters and menus operable by keyboard, with a visible focus indicator and a sensible focus order.",
+          "Describe product cards with useful product names and prices; ensure linked images and controls have clear names.",
+          "When filters or search results update dynamically, make the change understandable without unexpectedly moving keyboard focus."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "3. Check product pages and variants"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Write concise, contextual alt text for informative product photos; use empty alt text for purely decorative images.",
+          "Ensure image galleries have keyboard-operable controls with clear names and visible focus.",
+          "Make size, color, and other variant choices available to keyboard and screen reader users, and communicate the selected option.",
+          "Present price, sale price, availability, shipping details, and required purchase information as text—not by color alone.",
+          "Make accordions, tabs, quantity controls, and add-to-cart buttons operable and clearly named."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "4. Test cart and checkout carefully"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "After adding an item or changing quantity, make cart updates clear to assistive technology users without disrupting their place.",
+          "Check that cart drawers and dialogs receive and return focus appropriately, close with the expected controls, and do not trap keyboard users.",
+          "Provide persistent labels and instructions for checkout fields; do not rely on placeholders as the only label.",
+          "Make required fields, validation errors, and recovery steps clear in text, and ensure errors are associated with their fields.",
+          "Test the entire purchase flow with a keyboard, including discounts, shipping choices, payment steps, and confirmation."
+        ]
+      },
+      "Shopify checkout customization depends on the store setup and plan. Test the actual checkout experience and available settings rather than assuming theme fixes also cover checkout.",
+      {
+        "type": "h2",
+        "text": "5. Review contrast, content, and mobile use"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Check text, buttons, form errors, icons, and focus indicators for sufficient contrast against their backgrounds.",
+          "Use descriptive link text, clear instructions, readable headings, and captions or alternatives for relevant media.",
+          "At zoom and narrow viewport widths, confirm content reflows without clipped text or unnecessary two-direction scrolling.",
+          "Make touch targets usable and ensure sticky banners, chat widgets, and promotions do not obscure focused content."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "6. Do a manual keyboard and screen reader pass"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Put the mouse aside and use Tab and Shift+Tab to reach every control, checking that focus stays visible and follows a sensible order.",
+          "Use Enter, Space, and Escape where appropriate to operate navigation, filters, variant controls, dialogs, and cart interactions.",
+          "Complete a product-to-purchase task with a screen reader and listen for useful names, selected states, prices, errors, and cart updates.",
+          "Record the page, steps, observed behavior, user impact, and a suggested fix for each barrier, then retest after changes."
+        ]
+      },
+      "Automated checkers can help find some detectable problems, but they cannot confirm that a complete shopping journey is usable. Pair scans with manual testing and review third-party apps such as reviews, subscriptions, chat, and promotions because their interfaces can introduce new barriers.",
+      "For Shopify-specific audit and remediation support, explore <a href=\"shopify-accessibility-fixes.html\">Shopify accessibility fixes</a>. You can also use the <a href=\"wcag-contrast-checker.html\">free WCAG contrast checker</a> and follow our <a href=\"blog/how-to-test-website-accessibility-manually.html\">manual accessibility testing guide</a> for additional checks."
     ]
   }
 ]
