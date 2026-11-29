@@ -195,3 +195,202 @@
   from = "/blog/building-blocks-of-inclusivity-the-power-of-semantic-html.html"
   to = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility.html"
   status = 301
+
+# ============================================================
+# Canonical Extensionless -> .html 301 Redirects
+# ============================================================
+
+[[redirects]]
+  from = "/about"
+  to = "/about.html"
+  status = 301
+
+[[redirects]]
+  from = "/accessibility-checker"
+  to = "/accessibility-checker.html"
+  status = 301
+
+[[redirects]]
+  from = "/accessibility-resources"
+  to = "/accessibility-resources.html"
+  status = 301
+
+[[redirects]]
+  from = "/ada-website-compliance"
+  to = "/ada-website-compliance.html"
+  status = 301
+
+[[redirects]]
+  from = "/agency-accessibility-support"
+  to = "/agency-accessibility-support.html"
+  status = 301
+
+[[redirects]]
+  from = "/aoda-website-compliance"
+  to = "/aoda-website-compliance.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog"
+  to = "/blog.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 301
+
+[[redirects]]
+  from = "/pricing"
+  to = "/pricing.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy.html"
+  status = 301
+
+[[redirects]]
+  from = "/refund"
+  to = "/refund.html"
+  status = 301
+
+[[redirects]]
+  from = "/selected-work"
+  to = "/selected-work.html"
+  status = 301
+
+[[redirects]]
+  from = "/services"
+  to = "/services.html"
+  status = 301
+
+[[redirects]]
+  from = "/terms-of-service"
+  to = "/terms-of-service.html"
+  status = 301
+
+[[redirects]]
+  from = "/wcag-accessibility-audit"
+  to = "/wcag-accessibility-audit.html"
+  status = 301
+
+[[redirects]]
+  from = "/wcag-contrast-checker"
+  to = "/wcag-contrast-checker.html"
+  status = 301
+
+[[redirects]]
+  from = "/website-accessibility-remediation"
+  to = "/website-accessibility-remediation.html"
+  status = 301
+
+[[redirects]]
+  from = "/wordpress-accessibility-fixes"
+  to = "/wordpress-accessibility-fixes.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/accessibility-overlays-vs-manual-wcag-audit"
+  to = "/blog/accessibility-overlays-vs-manual-wcag-audit.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/ada-website-compliance-checklist-for-small-businesses"
+  to = "/blog/ada-website-compliance-checklist-for-small-businesses.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/alt-text-accessibility-best-practices-for-wcag"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/best-accessibility-audit-tools-for-website-owners"
+  to = "/blog/best-accessibility-audit-tools-for-website-owners.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility"
+  to = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/color-contrast-accessibility-checker-guide"
+  to = "/blog/color-contrast-accessibility-checker-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/common-wcag-failures-found-on-business-websites"
+  to = "/blog/common-wcag-failures-found-on-business-websites.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce"
+  to = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/ecommerce-accessibility-checklist-shopify"
+  to = "/blog/ecommerce-accessibility-checklist-shopify.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/form-accessibility-checklist-for-wcag-compliance"
+  to = "/blog/form-accessibility-checklist-for-wcag-compliance.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/free-website-accessibility-testing-tools-checklist"
+  to = "/blog/free-website-accessibility-testing-tools-checklist.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-check-if-your-website-is-wcag-compliant"
+  to = "/blog/how-to-check-if-your-website-is-wcag-compliant.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-fix-website-accessibility-issues-beginners-guide"
+  to = "/blog/how-to-fix-website-accessibility-issues-beginners-guide.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-make-a-wordpress-website-ada-compliant"
+  to = "/blog/how-to-make-a-wordpress-website-ada-compliant.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/how-to-test-website-accessibility-manually"
+  to = "/blog/how-to-test-website-accessibility-manually.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/keyboard-navigation-accessibility-checklist"
+  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/wcag-2-2-checklist-for-small-business-websites"
+  to = "/blog/wcag-2-2-checklist-for-small-business-websites.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/website-accessibility-audit-checklist-for-beginners"
+  to = "/blog/website-accessibility-audit-checklist-for-beginners.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/why-accessibility-audits-save-time"
+  to = "/blog/why-accessibility-audits-save-time.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog/wordpress-accessibility-issues-and-how-to-fix-them"
+  to = "/blog/wordpress-accessibility-issues-and-how-to-fix-them.html"
+  status = 301

@@ -1,5 +1,143 @@
 [
   {
+    "id": "accessibility-overlays-vs-manual-wcag-audit-2026-11-29",
+    "slug": "accessibility-overlays-vs-manual-wcag-audit",
+    "title": "Accessibility Overlays vs. Manual WCAG Audits: What Actually Works",
+    "date": "2026-11-29",
+    "excerpt": "Thinking about installing a one-click accessibility widget or overlay? Learn why overlays fail WCAG 2.2 and ADA audits—and how manual testing and code-level fixes solve barriers permanently.",
+    "readTime": "8 min read",
+    "tags": [
+      "Accessibility Overlays",
+      "Manual Testing",
+      "WCAG 2.2",
+      "ADA Compliance",
+      "Remediation"
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Why Businesses Install Accessibility Overlays (and Why They Disappoint)"
+      },
+      "Many business owners are pitched JavaScript 'accessibility overlay' widgets promising instant ADA and WCAG compliance with a single line of code. On the surface, a floating toolbar that changes font sizes or contrast looks convenient.",
+      "In reality, an overlay sits on top of your existing website without fixing the underlying HTML, CSS, JavaScript, and ARIA. When a screen reader user or keyboard-only visitor hits a broken checkout form, an unlabeled icon button, or a trapped modal, the widget cannot repair your site's source code reliably.",
+      {
+        "type": "h2",
+        "text": "5 Critical Limitations of Overlay Widgets"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Broken form labels and validation: Widgets cannot reliably guess what an unlabeled custom input means or wire up proper `aria-describedby` error messages.",
+          "Keyboard traps remain trapped: Custom mega menus, sliders, and modals built with non-semantic `<div>`s still block Tab and Escape navigation.",
+          "Assistive tech users already have their own tools: Screen reader and magnification users rely on NVDA, JAWS, VoiceOver, and OS settings—an extra widget often conflicts with them.",
+          "Generic AI alt text misses context: Automated guesses frequently misdescribe product details, charts, and functional link images.",
+          "Ongoing subscription lock-in: Removing the script immediately removes whatever superficial adjustments it applied."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "What a Manual WCAG Audit + Code-Level Remediation Delivers Instead"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Real human testing with keyboard-only navigation and NVDA, JAWS, and VoiceOver across your key user journeys.",
+          "Prioritized, screenshot-backed findings mapped to WCAG 2.2 Level AA success criteria.",
+          "Permanent fixes in your actual HTML, CSS, JavaScript, Shopify Liquid, or WordPress child theme.",
+          "Faster performance and better SEO—because semantic HTML, clean headings, and descriptive links help Google understand your site too."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Switching Off an Overlay? Here Is How to Transition Safely"
+      },
+      "If you currently run an overlay widget and want real, durable compliance without breaking your design, start with a <a href=\"wcag-accessibility-audit.html\">manual WCAG accessibility audit</a> or <a href=\"website-accessibility-remediation.html\">code-level remediation sprint</a>. You can also <a href=\"contact.html\">request a free 3-issue teardown</a> to see real barriers on your highest-value page."
+    ]
+  },
+  {
+    "id": "ecommerce-accessibility-checklist-for-shopify-and-woocommerce-2026-11-29",
+    "slug": "ecommerce-accessibility-checklist-for-shopify-and-woocommerce",
+    "title": "Ecommerce Accessibility Checklist for Shopify & WooCommerce (WCAG 2.2 AA)",
+    "date": "2026-11-29",
+    "excerpt": "A practical WCAG 2.2 AA ecommerce accessibility checklist covering Shopify and WooCommerce navigation, product variants, cart drawers, checkout forms, and ADA compliance.",
+    "readTime": "10 min read",
+    "tags": [
+      "Ecommerce Accessibility",
+      "Shopify",
+      "WooCommerce",
+      "WCAG 2.2",
+      "ADA Compliance"
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Why Ecommerce Accessibility Directly Impacts Sales and ADA Risk"
+      },
+      "Online stores are among the most frequently audited and litigated websites under ADA Title III and the European Accessibility Act (EAA). Beyond legal risk, every inaccessible product filter, unlabeled size selector, or keyboard-trapped cart drawer directly costs you completed checkouts.",
+      "Whether your storefront runs on Shopify, Shopify Plus, WooCommerce, or Magento, fixing template-level WCAG 2.2 AA barriers improves usability for screen reader and keyboard shoppers while making your store cleaner and easier to crawl for search engines.",
+      {
+        "type": "h2",
+        "text": "1. Header Navigation, Search & Promo Popups"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Mega menus open, navigate, and close cleanly using Tab, Enter, Space, Arrow keys, and Escape.",
+          "Mobile menu drawers trap focus inside the open drawer and return focus to the menu button when closed.",
+          "Search bars have a visible or programmatically associated `<label>` and announce live search suggestions safely.",
+          "Discount or newsletter popups have a keyboard-focusable Close button, respond to Escape, and never trap users."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "2. Collection Pages, Filters & Product Cards"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Filter checkboxes, price sliders, and sort dropdowns work with keyboard-only navigation and announce updated results.",
+          "Product images have concise, descriptive alt text (without keyword stuffing), while decorative badges use `alt=\"\"`.",
+          "Sale prices and strike-through prices are announced clearly (not just conveyed by red color).",
+          "Visible focus outlines appear around every product card link, quick-view trigger, and pagination button."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "3. Product Detail Pages (Variants, Swatches & Quantity)"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Color swatches and size buttons use real `<button>` or `<input type=\"radio\">` controls with clear text or `aria-label` (e.g., 'Select color Navy Blue').",
+          "Out-of-stock states are communicated in text or `aria-disabled`, not solely by fading opacity.",
+          "Quantity increment/decrement (`+` / `-`) buttons have descriptive labels like 'Increase quantity' and 'Decrease quantity'.",
+          "Product tabs, accordions (Shipping, Sizing, Reviews), and size-guide modals follow standard keyboard and ARIA patterns."
+        ]
+      },
+      {
+        "type": "code",
+        "text": "<!-- Accessible color swatch example -->\n<fieldset>\n  <legend>Color: Navy Blue</legend>\n  <button type=\"button\" aria-pressed=\"true\" aria-label=\"Color Navy Blue\"></button>\n  <button type=\"button\" aria-pressed=\"false\" aria-label=\"Color Forest Green\"></button>\n</fieldset>"
+      },
+      {
+        "type": "h2",
+        "text": "4. Cart Drawers & Checkout Flows"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Slide-out cart drawers move keyboard focus into the drawer when opened and announce item/subtotal updates via `aria-live=\"polite\"`.",
+          "Remove-item icons have explicit accessible names (e.g., 'Remove Canvas Tote from cart').",
+          "Every checkout field—shipping, billing, promo code, payment—has a persistent `<label>`, `autocomplete` attribute, and inline error text linked with `aria-describedby`."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Next Steps for Your Store"
+      },
+      "Start by testing one collection page, one product page, and your cart drawer without using a mouse. Need help fixing Shopify Liquid or WooCommerce templates? Explore our <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a>, <a href=\"wordpress-accessibility-fixes.html\">WordPress &amp; WooCommerce fixes</a>, or <a href=\"contact.html\">request a free 3-issue store teardown</a>."
+    ]
+  },
+  {
     "id": "beyond-divs-the-power-of-semantic-html-for-true-web-accessibility-2026-11-01",
     "slug": "beyond-divs-the-power-of-semantic-html-for-true-web-accessibility",
     "title": "Beyond Divs: The Power of Semantic HTML for True Web Accessibility",
