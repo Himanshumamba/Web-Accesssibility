@@ -1,9 +1,9 @@
-name: Scheduled Auto Blog Post
+name: Monthly Auto Blog Post
 
 on:
   schedule:
-    # Runs once at 12:00 PM IST (06:30 UTC) on December 2, 2026.
-    - cron: '30 6 2 12 *'
+    # Runs at 12:00 PM IST (06:30 UTC) on the 1st of every month.
+    - cron: '30 6 1 * *'
   workflow_dispatch:
 
 jobs:
@@ -13,35 +13,21 @@ jobs:
       contents: write
 
     steps:
-      - name: Confirm scheduled run date
-        if: github.event_name == 'schedule'
-        id: confirm
-        run: |
-          if [ "$(date -u +%Y-%m-%d)" = "2026-12-02" ]; then
-            echo "run_now=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "run_now=false" >> "$GITHUB_OUTPUT"
-          fi
-
       - name: Checkout repository
-        if: github.event_name != 'schedule' || steps.confirm.outputs.run_now == 'true'
         uses: actions/checkout@v4
 
       - name: Setup Node.js
-        if: github.event_name != 'schedule' || steps.confirm.outputs.run_now == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
       - name: Generate Blog Post
-        if: github.event_name != 'schedule' || steps.confirm.outputs.run_now == 'true'
         env:
           # This securely gets the API key from your GitHub secrets
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node generate-blog.js
 
       - name: Commit and Push changes
-        if: github.event_name != 'schedule' || steps.confirm.outputs.run_now == 'true'
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
