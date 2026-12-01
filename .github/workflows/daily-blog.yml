@@ -2,8 +2,8 @@ name: Monthly Auto Blog Post
 
 on:
   schedule:
-    # Runs automatically on the 1st day of every month at 12:00 PM UTC
-    - cron: '0 12 1 * *'
+    # Runs at 19:00 UTC on the 1st of every month (= 12:30 AM IST on the 2nd)
+    - cron: '0 19 1 * *'
   workflow_dispatch:
 
 jobs:
