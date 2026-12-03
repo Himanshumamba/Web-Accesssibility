@@ -1,4 +1,4 @@
-const fs = require('fs');
+import fs from 'node:fs';
 
 function wordCountFromBody(body) {
   if (!Array.isArray(body)) return 0;

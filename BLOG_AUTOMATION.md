@@ -12,7 +12,7 @@ node scripts/generate-blog-post.mjs
 
 The script saves a JSON file in `drafts/`. Review and edit the draft for accuracy, useful original examples, and client relevance before adding it to `blog-posts.json`. Generated drafts are not published automatically.
 
-GitHub Actions generates and publishes one post on the 1st of each month at 12:00 UTC (5:30 PM India time). It adds the post to `blog-posts.json` and pushes the change; Netlify then builds the article page, archive, and sitemap. The workflow can also be started manually from GitHub Actions. It uses the `GEMINI_API_KEY` repository secret.
+GitHub Actions is configured to generate and publish one post on the 3rd of each month at 09:00 UTC (2:30 PM India time), as defined in `.github/workflows/daily-blog.yml`. It adds the post to `blog-posts.json` and pushes the change; Netlify then builds the article page, archive, and sitemap. Scheduled runs can be delayed or missed, so verify the run in the repository's Actions tab. If no scheduled run appears, start **Monthly Auto Blog Post** manually with **Run workflow**. The workflow uses the `GEMINI_API_KEY` repository secret.
 
 ## Publish a reviewed post
 
