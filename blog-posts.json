@@ -1,5 +1,60 @@
 [
   {
+    "id": "how-to-explain-accessibility-fixes-to-developers-without-slowing-delivery-2026-12-04",
+    "slug": "how-to-explain-accessibility-fixes-to-developers-without-slowing-delivery",
+    "title": "How to Explain Accessibility Fixes to Developers Without Slowing Delivery",
+    "date": "2026-12-04",
+    "excerpt": "Learn how to bridge the gap between compliance requirements and dev sprints to implement WCAG fixes without slowing down feature delivery.",
+    "readTime": "4 min read",
+    "tags": [
+      "Web Accessibility",
+      "WCAG 2.2",
+      "Developer Workflow",
+      "ADA Compliance",
+      "AODA"
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "The Communication Gap Between Designers, Product Owners, and Developers"
+      },
+      "When striving for <a href=\"ada-website-compliance.html\">ADA website compliance</a> or meeting the strict standards of <a href=\"aoda-website-compliance.html\">AODA website compliance</a>, the friction rarely stems from a lack of technical capability. Instead, it comes from how accessibility tickets are written, prioritized, and handed off to engineering teams. Vague bug reports like 'fix keyboard navigation' or 'improve color contrast' often get pushed to the bottom of the backlog because developers lack the specific context, expected behaviors, and implementation patterns needed to execute them efficiently.",
+      "For US and Canadian business owners and product managers, bridging this gap is essential. When accessibility is treated as a separate, retroactive patch rather than an integrated part of the development lifecycle, delivery speeds plummet and friction builds between stakeholders and engineering.",
+      {
+        "type": "h2",
+        "text": "Actionable Strategies to Integrate Accessibility into Dev Sprints"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Translate audit findings into component-level acceptance criteria rather than abstract WCAG success criteria codes.",
+          "Provide explicit expected keyboard behaviors, such as exact Tab, Shift+Tab, Escape, and Enter key routines for custom modals and dropdowns.",
+          "Include required ARIA states and property changes directly in Jira, Linear, or GitHub issues before grooming sessions begin.",
+          "Pair <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> or custom framework updates with existing refactoring tasks to optimize sprint velocity."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Writing Developer-Friendly Accessibility Tickets"
+      },
+      "Developers appreciate clarity, technical constraints, and reproducible test steps. When filing an accessibility ticket following a <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a>, avoid simply pasting error logs from automated scanners. Instead, specify the exact DOM element, the interactive state that fails, and the precise remedy required to satisfy WCAG 2.2 AA guidelines.",
+      "For instance, instead of writing 'Make this dropdown accessible,' frame the ticket around semantic markup, keyboard operability, and screen reader announcements. This eliminates guesswork, reduces QA cycles, and prevents costly rework after code has already been merged to the main branch.",
+      {
+        "type": "h2",
+        "text": "Practical Implementation Example: Accessible Disclosure Widget"
+      },
+      {
+        "type": "code",
+        "text": "<div class=\"dropdown\">\n  <button aria-expanded=\"false\" aria-controls=\"dropdown-menu-1\" id=\"dropdown-btn-1\">\n    Account Options\n  </button>\n  <ul id=\"dropdown-menu-1\" class=\"menu\" hidden>\n    <li><a href=\"/profile\">Profile Settings</a></li>\n    <li><a href=\"/billing\">Billing & Plans</a></li>\n    <li><a href=\"/logout\">Log Out</a></li>\n  </ul>\n</div>\n\n<script>\n  const btn = document.getElementById('dropdown-btn-1');\n  const menu = document.getElementById('dropdown-menu-1');\n  \n  btn.addEventListener('click', () => {\n    const isExpanded = btn.getAttribute('aria-expanded') === 'true';\n    btn.setAttribute('aria-expanded', !isExpanded);\n    menu.hidden = isExpanded;\n  });\n</script>"
+      },
+      {
+        "type": "h2",
+        "text": "Next Steps for Engineering and Product Teams"
+      },
+      "Streamlining accessibility remediation requires alignment across design, product, and engineering. By treating accessibility as a standard functional requirement rather than a compliance afterthought, your team can maintain rapid deployment cycles while protecting your business from legal risk. Ready to evaluate your digital properties and streamline your remediation roadmap? Schedule a <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a> or <a href=\"contact.html\">request a free review</a> with our team today."
+    ]
+  },
+  {
     "id": "how-small-businesses-can-prepare-for-a-wcag-accessibility-audit-2026-12-03",
     "slug": "how-small-businesses-can-prepare-for-a-wcag-accessibility-audit",
     "title": "How Small Businesses Can Prepare for a WCAG Accessibility Audit",
