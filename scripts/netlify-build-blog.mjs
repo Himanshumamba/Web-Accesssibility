@@ -305,7 +305,7 @@ function sitemapEntry(loc, lastmod) {
   return `  <url>\n    <loc>${escapeHtml(loc)}</loc>\n    <lastmod>${escapeHtml(lastmod)}</lastmod>\n  </url>`;
 }
 
-function updateSitemap(currentSitemap, posts, archivePageCount) {
+function updateSitemap(currentSitemap, posts) {
   const openTag = currentSitemap.match(/<urlset\b[^>]*>/)?.[0]
     || '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
   const escapedSiteUrl = siteUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -321,13 +321,7 @@ function updateSitemap(currentSitemap, posts, archivePageCount) {
     `${siteUrl}/blog/${normalizeSlug(post)}`,
     post.date || new Date().toISOString().slice(0, 10)
   ));
-  const archiveEntries = Array.from({ length: Math.max(archivePageCount - 1, 0) }, (_, index) => {
-    const page = index + 2;
-    const lastmod = posts[index * archivePageSize + archivePageSize]?.date || posts[0]?.date || "";
-    return sitemapEntry(`${siteUrl}/blog-page-${page}`, lastmod);
-  });
-
-  const allEntries = [...existingEntries, ...postEntries, ...archiveEntries];
+  const allEntries = [...existingEntries, ...postEntries];
   const declaration = currentSitemap.startsWith("<?xml")
     ? currentSitemap.slice(0, currentSitemap.indexOf("?>") + 2)
     : '<?xml version="1.0" encoding="UTF-8"?>';
@@ -399,7 +393,7 @@ async function main() {
   const archivePageCount = await writeArchivePages(blogTemplate, posts);
 
   const currentSitemap = await fs.readFile(sitemapPath, "utf8");
-  await fs.writeFile(sitemapPath, updateSitemap(currentSitemap, posts, archivePageCount), "utf8");
+  await fs.writeFile(sitemapPath, updateSitemap(currentSitemap, posts), "utf8");
 
   console.log(`Generated ${posts.length} individual blog pages across ${archivePageCount} archive pages and updated the sitemap.`);
 }

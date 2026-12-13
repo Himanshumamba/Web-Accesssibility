@@ -321,7 +321,13 @@
 
 [[redirects]]
   from = "/blog/ecommerce-accessibility-checklist-shopify.html"
-  to = "/blog/ecommerce-accessibility-checklist-shopify"
+  to = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/ecommerce-accessibility-checklist-shopify"
+  to = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce"
   status = 301
   force = true
 
