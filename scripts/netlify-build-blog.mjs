@@ -382,6 +382,40 @@ async function writeArchivePages(template, posts) {
   return pageCount;
 }
 
+async function collectHtmlPages(directory, relativeDirectory = "") {
+  const entries = await fs.readdir(directory, { withFileTypes: true });
+  const pages = [];
+
+  for (const entry of entries) {
+    if (entry.isDirectory()) {
+      if ([".git", ".netlify", "node_modules"].includes(entry.name)) {
+        continue;
+      }
+      pages.push(...await collectHtmlPages(
+        path.join(directory, entry.name),
+        path.join(relativeDirectory, entry.name)
+      ));
+    } else if (entry.isFile() && entry.name.endsWith(".html")) {
+      pages.push(path.join(relativeDirectory, entry.name));
+    }
+  }
+
+  return pages;
+}
+
+async function writeCleanUrlRedirects() {
+  const pages = (await collectHtmlPages(rootDir))
+    .map((page) => page.split(path.sep).join("/"))
+    .sort();
+  const rules = pages.map((page) => {
+    const route = `/${page.replace(/\.html$/i, "")}`;
+    const destination = route.replace(/\/index$/i, "/") || "/";
+    return `${route}.html ${destination} 301!`;
+  });
+
+  await fs.writeFile(path.join(rootDir, "_redirects"), `${rules.join("\n")}\n`, "utf8");
+}
+
 async function main() {
   const posts = JSON.parse(await fs.readFile(postsPath, "utf8"))
     .filter((post) => post && post.title && (post.slug || post.title))
@@ -391,6 +425,8 @@ async function main() {
 
   const blogTemplate = await fs.readFile(blogPagePath, "utf8");
   const archivePageCount = await writeArchivePages(blogTemplate, posts);
+
+  await writeCleanUrlRedirects();
 
   const currentSitemap = await fs.readFile(sitemapPath, "utf8");
   await fs.writeFile(sitemapPath, updateSitemap(currentSitemap, posts), "utf8");
