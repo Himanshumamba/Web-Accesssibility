@@ -18,7 +18,7 @@
         "type": "h2",
         "text": "The Communication Gap Between Designers, Product Owners, and Developers"
       },
-      "When striving for <a href=\"ada-website-compliance.html\">ADA website compliance</a> or meeting the strict standards of <a href=\"aoda-website-compliance.html\">AODA website compliance</a>, the friction rarely stems from a lack of technical capability. Instead, it comes from how accessibility tickets are written, prioritized, and handed off to engineering teams. Vague bug reports like 'fix keyboard navigation' or 'improve color contrast' often get pushed to the bottom of the backlog because developers lack the specific context, expected behaviors, and implementation patterns needed to execute them efficiently.",
+      "When striving for <a href=\"ada-website-compliance\">ADA website compliance</a> or meeting the strict standards of <a href=\"aoda-website-compliance\">AODA website compliance</a>, the friction rarely stems from a lack of technical capability. Instead, it comes from how accessibility tickets are written, prioritized, and handed off to engineering teams. Vague bug reports like 'fix keyboard navigation' or 'improve color contrast' often get pushed to the bottom of the backlog because developers lack the specific context, expected behaviors, and implementation patterns needed to execute them efficiently.",
       "For US and Canadian business owners and product managers, bridging this gap is essential. When accessibility is treated as a separate, retroactive patch rather than an integrated part of the development lifecycle, delivery speeds plummet and friction builds between stakeholders and engineering.",
       {
         "type": "h2",
@@ -30,14 +30,14 @@
           "Translate audit findings into component-level acceptance criteria rather than abstract WCAG success criteria codes.",
           "Provide explicit expected keyboard behaviors, such as exact Tab, Shift+Tab, Escape, and Enter key routines for custom modals and dropdowns.",
           "Include required ARIA states and property changes directly in Jira, Linear, or GitHub issues before grooming sessions begin.",
-          "Pair <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> or custom framework updates with existing refactoring tasks to optimize sprint velocity."
+          "Pair <a href=\"wordpress-accessibility-fixes\">WordPress accessibility fixes</a> or custom framework updates with existing refactoring tasks to optimize sprint velocity."
         ]
       },
       {
         "type": "h2",
         "text": "Writing Developer-Friendly Accessibility Tickets"
       },
-      "Developers appreciate clarity, technical constraints, and reproducible test steps. When filing an accessibility ticket following a <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a>, avoid simply pasting error logs from automated scanners. Instead, specify the exact DOM element, the interactive state that fails, and the precise remedy required to satisfy WCAG 2.2 AA guidelines.",
+      "Developers appreciate clarity, technical constraints, and reproducible test steps. When filing an accessibility ticket following a <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a>, avoid simply pasting error logs from automated scanners. Instead, specify the exact DOM element, the interactive state that fails, and the precise remedy required to satisfy WCAG 2.2 AA guidelines.",
       "For instance, instead of writing 'Make this dropdown accessible,' frame the ticket around semantic markup, keyboard operability, and screen reader announcements. This eliminates guesswork, reduces QA cycles, and prevents costly rework after code has already been merged to the main branch.",
       {
         "type": "h2",
@@ -51,7 +51,7 @@
         "type": "h2",
         "text": "Next Steps for Engineering and Product Teams"
       },
-      "Streamlining accessibility remediation requires alignment across design, product, and engineering. By treating accessibility as a standard functional requirement rather than a compliance afterthought, your team can maintain rapid deployment cycles while protecting your business from legal risk. Ready to evaluate your digital properties and streamline your remediation roadmap? Schedule a <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a> or <a href=\"contact.html\">request a free review</a> with our team today."
+      "Streamlining accessibility remediation requires alignment across design, product, and engineering. By treating accessibility as a standard functional requirement rather than a compliance afterthought, your team can maintain rapid deployment cycles while protecting your business from legal risk. Ready to evaluate your digital properties and streamline your remediation roadmap? Schedule a <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a> or <a href=\"contact\">request a free review</a> with our team today."
     ]
   },
   {
@@ -72,7 +72,7 @@
         "type": "h2",
         "text": "Why Proper Preparation Matters for Your WCAG Audit"
       },
-      "Investing in digital inclusivity is a critical legal and operational step for businesses operating in the US and Canada. Whether you are aiming for baseline <a href=\"ada-website-compliance.html\">ADA website compliance</a> under Title III or fulfilling strict Canadian provincial mandates like <a href=\"aoda-website-compliance.html\">AODA website compliance</a>, understanding what to expect during a professional evaluation saves both time and budget. Many site owners treat an accessibility review like a simple automated software scan, only to face mounting remediation costs when developers must untangle deeply embedded structural errors.",
+      "Investing in digital inclusivity is a critical legal and operational step for businesses operating in the US and Canada. Whether you are aiming for baseline <a href=\"ada-website-compliance\">ADA website compliance</a> under Title III or fulfilling strict Canadian provincial mandates like <a href=\"aoda-website-compliance\">AODA website compliance</a>, understanding what to expect during a professional evaluation saves both time and budget. Many site owners treat an accessibility review like a simple automated software scan, only to face mounting remediation costs when developers must untangle deeply embedded structural errors.",
       "Preparing your internal team, staging environments, and content managers for a third-party evaluation ensures the process goes smoothly. Instead of scrambling to fix issues live, proactive preparation helps you catalog assets, map user journeys, and give auditors clear pathways to test critical conversion points like checkout flows, lead capture forms, and dynamic modals.",
       {
         "type": "h2",
@@ -110,16 +110,16 @@
         "type": "h2",
         "text": "Practical Implementation Example: Preparing Accessible Staging Elements"
       },
-      "When giving auditors access to a staging environment for your <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> or custom web application, ensure that core structural elements like landmarks and heading hierarchies are cleanly structured. Below is an example of semantic markup that auditors look for to pass WCAG 2.2 landmark requirements:",
+      "When giving auditors access to a staging environment for your <a href=\"wordpress-accessibility-fixes\">WordPress accessibility fixes</a> or custom web application, ensure that core structural elements like landmarks and heading hierarchies are cleanly structured. Below is an example of semantic markup that auditors look for to pass WCAG 2.2 landmark requirements:",
       {
         "type": "code",
-        "text": "<header role=\"banner\">\n  <nav aria-label=\"Main Navigation\" role=\"navigation\">\n    <ul>\n      <li><a href=\"index.html\">Home</a></li>\n      <li><a href=\"services.html\">Services</a></li>\n      <li><a href=\"contact.html\">Contact</a></li>\n    </ul>\n  </nav>\n</header>\n<main id=\"main-content\" role=\"main\">\n  <h1>Professional Accessibility Auditing Services</h1>\n  <p>Prepare your organization for complete compliance today.</p>\n</main>"
+        "text": "<header role=\"banner\">\n  <nav aria-label=\"Main Navigation\" role=\"navigation\">\n    <ul>\n      <li><a href=\"index\">Home</a></li>\n      <li><a href=\"services\">Services</a></li>\n      <li><a href=\"contact\">Contact</a></li>\n    </ul>\n  </nav>\n</header>\n<main id=\"main-content\" role=\"main\">\n  <h1>Professional Accessibility Auditing Services</h1>\n  <p>Prepare your organization for complete compliance today.</p>\n</main>"
       },
       {
         "type": "h2",
         "text": "Next Steps to Get Started"
       },
-      "Proper preparation transforms an audit from an intimidating compliance hurdle into a clear, manageable roadmap for digital improvement. By organizing your assets, aligning your team, and documenting your workflows, you accelerate remediation timelines and protect your brand from legal exposure. Ready to evaluate your digital presence? Schedule a comprehensive <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a> or <a href=\"contact.html\">request a free review</a> with our senior compliance consultants today."
+      "Proper preparation transforms an audit from an intimidating compliance hurdle into a clear, manageable roadmap for digital improvement. By organizing your assets, aligning your team, and documenting your workflows, you accelerate remediation timelines and protect your brand from legal exposure. Ready to evaluate your digital presence? Schedule a comprehensive <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a> or <a href=\"contact\">request a free review</a> with our senior compliance consultants today."
     ]
   },
   {

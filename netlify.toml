@@ -344,6 +344,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/how-small-businesses-can-prepare-for-a-wcag-accessibility-audit.html"
+  to = "/blog/how-small-businesses-can-prepare-for-a-wcag-accessibility-audit"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/how-to-check-if-your-website-is-wcag-compliant.html"
   to = "/blog/how-to-check-if-your-website-is-wcag-compliant"
   status = 301
@@ -352,6 +358,12 @@
 [[redirects]]
   from = "/blog/how-to-fix-website-accessibility-issues-beginners-guide.html"
   to = "/blog/how-to-fix-website-accessibility-issues-beginners-guide"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/how-to-explain-accessibility-fixes-to-developers-without-slowing-delivery.html"
+  to = "/blog/how-to-explain-accessibility-fixes-to-developers-without-slowing-delivery"
   status = 301
   force = true
 
