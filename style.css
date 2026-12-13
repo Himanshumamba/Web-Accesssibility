@@ -3985,3 +3985,322 @@ p {
     flex-direction: column;
   }
 }
+
+
+.skip-link{position:absolute;left:-9999px;top:0;background:#111;color:#fff;
+  padding:.75rem 1.25rem;z-index:9999;border-radius:0 0 .25rem 0;font-weight:600}
+.skip-link:focus{left:0;outline:3px solid #fff;outline-offset:2px}
+
+.audit-image{height:auto;max-width:100%}
+
+.work-with-me-page main > .section {
+  max-width: 1180px;
+  padding: 3.25rem 2rem;
+}
+
+.work-with-me-page .work-with-me-hero {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 1180px;
+  margin: 1.5rem auto 0;
+  padding: clamp(2rem, 5vw, 4rem);
+  border: 1px solid #e8defa;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #faf8ff 0%, #f3edff 100%);
+  text-align: left;
+}
+
+.work-with-me-page .work-with-me-hero h1 {
+  margin: 0.25rem 0 0.75rem;
+  font-size: clamp(2.4rem, 5vw, 3.75rem);
+  letter-spacing: -0.035em;
+}
+
+.work-with-me-page .work-with-me-hero .section-intro {
+  max-width: 690px;
+  margin: 0;
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.6;
+}
+
+.work-with-me-page .work-with-me-hero .hero-actions {
+  justify-content: flex-start;
+  margin: 1.5rem 0 0;
+}
+
+.work-with-me-promises {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.work-with-me-promises li {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #ded2f5;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.75);
+  color: #39304d;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.work-with-me-page .work-with-me-packages {
+  max-width: 1320px;
+  padding-top: 2rem;
+}
+
+.work-with-me-section-intro {
+  max-width: 64ch;
+  margin: 0.75rem auto 1.5rem;
+}
+
+.work-with-me-page .work-package-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.work-with-me-page .work-package-card {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid #e7e4ed;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(28, 22, 43, 0.06);
+}
+
+.work-with-me-page .work-package-card--audit {
+  border: 2px solid #6924df;
+  box-shadow: 0 12px 32px rgba(105, 36, 223, 0.12);
+}
+
+.work-with-me-page .work-package-card h3 {
+  margin: 0.2rem 0 0.7rem;
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  line-height: 1.25;
+}
+
+.work-with-me-page .work-package-price {
+  margin: 0 0 0.8rem;
+  color: #171827;
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.work-with-me-page .work-package-price span {
+  color: #626173;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.work-with-me-page .work-package-features {
+  display: grid;
+  gap: 0.55rem;
+  margin: 1rem 0;
+  padding-left: 1.25rem;
+  color: #424354;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.work-with-me-page .work-package-features li::marker {
+  color: #6924df;
+}
+
+.work-with-me-page .work-package-fit,
+.work-with-me-page .work-package-delivery {
+  margin: 0.85rem 0;
+  padding-top: 0.8rem;
+  border-top: 1px solid #eeecf2;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.work-with-me-page .work-package-fit strong,
+.work-with-me-page .work-package-delivery strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #303142;
+}
+
+.work-with-me-page .work-package-card .btn {
+  width: 100%;
+  margin-top: auto;
+  white-space: normal;
+}
+
+.work-with-me-page .work-with-me-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.9rem;
+  max-width: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  counter-reset: work-step;
+  list-style: none;
+  text-align: left;
+}
+
+.work-with-me-page .work-with-me-steps li {
+  min-width: 0;
+  padding: 1.1rem;
+  border: 1px solid #e7e4ed;
+  border-radius: 14px;
+  background: #fff;
+  color: #424354;
+  line-height: 1.6;
+  counter-increment: work-step;
+}
+
+.work-with-me-page .work-with-me-steps li::before {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 0.7rem;
+  place-items: center;
+  border-radius: 50%;
+  background: #f1eaff;
+  color: #5419c2;
+  content: counter(work-step);
+  font-weight: 800;
+}
+
+.work-with-me-page .work-with-me-access .card {
+  border: 1px solid #e7e4ed;
+  box-shadow: 0 6px 20px rgba(28, 22, 43, 0.045);
+  text-align: left;
+}
+
+.work-with-me-page .work-with-me-access h3 {
+  margin-top: 0;
+}
+
+.work-with-me-page .work-with-me-boundaries {
+  box-sizing: border-box;
+  border: 1px solid #e8defa;
+  border-radius: 18px;
+  background: #faf8ff;
+}
+
+.work-with-me-page .work-with-me-boundaries .check-list {
+  max-width: 850px;
+  line-height: 1.7;
+}
+
+.work-with-me-page .work-with-me-faq details {
+  margin-top: 0.75rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid #e7e4ed;
+  border-radius: 12px;
+  background: #fff;
+  text-align: left;
+}
+
+.work-with-me-page .work-with-me-faq summary {
+  display: flex;
+  min-height: 1.75rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #252638;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.5;
+  list-style: none;
+}
+
+.work-with-me-page .work-with-me-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.work-with-me-page .work-with-me-faq summary::after {
+  flex: 0 0 auto;
+  color: #6924df;
+  content: "+";
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.work-with-me-page .work-with-me-faq details[open] {
+  border-color: #cbb3ef;
+  background: #fcfaff;
+}
+
+.work-with-me-page .work-with-me-faq details[open] summary::after {
+  content: "\2212";
+}
+
+.work-with-me-page .work-with-me-faq summary:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid #6924df;
+  outline-offset: 4px;
+}
+
+.work-with-me-page .work-with-me-faq details p {
+  max-width: 75ch;
+  margin: 0.8rem 0 0;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.work-with-me-page .work-with-me-cta {
+  box-sizing: border-box;
+  border-radius: 18px;
+  background: #f3edff;
+}
+
+.work-with-me-page .work-with-me-cta > p {
+  max-width: 68ch;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (max-width: 960px) {
+  .work-with-me-page .work-package-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .work-with-me-page .work-with-me-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .work-with-me-page main > .section {
+    padding: 2.25rem 1.25rem;
+  }
+
+  .work-with-me-page .work-with-me-hero {
+    width: calc(100% - 1rem);
+    margin-top: 0.75rem;
+    padding: 1.5rem;
+    border-radius: 18px;
+  }
+
+  .work-with-me-page .work-with-me-hero .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .work-with-me-page .work-with-me-hero .hero-actions .btn {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .work-with-me-page .work-package-grid,
+  .work-with-me-page .work-with-me-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .work-with-me-page .work-with-me-boundaries,
+  .work-with-me-page .work-with-me-cta {
+    width: calc(100% - 1rem);
+    padding: 1.5rem;
+  }
+}

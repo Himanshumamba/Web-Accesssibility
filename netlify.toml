@@ -226,6 +226,21 @@
   status = 301
 
 [[redirects]]
+  from = "/work-with-me"
+  to = "/work-with-me.html"
+  status = 301
+
+[[redirects]]
+  from = "/eaa-en-301-549"
+  to = "/eaa-en-301-549.html"
+  status = 301
+
+[[redirects]]
+  from = "/pdf-accessibility"
+  to = "/pdf-accessibility.html"
+  status = 301
+
+[[redirects]]
   from = "/aoda-website-compliance"
   to = "/aoda-website-compliance.html"
   status = 301

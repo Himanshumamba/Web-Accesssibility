@@ -104,6 +104,7 @@
 </head>
 
 <body class="homepage site-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <a class="brand-mark" href="index.html" aria-label="Himanshu Pandey, home">
@@ -114,6 +115,7 @@
       <a href="index.html" aria-current="page">Home</a>
       <a href="#services">Services</a>
       <a href="selected-work.html">Work</a>
+      <a href="work-with-me.html">Work With Me</a>
       <a href="accessibility-audit.html">Free Page Scan</a>
       <a href="blog.html">Insights</a>
       <a href="about.html">About</a>
@@ -122,14 +124,14 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero homepage-hero" id="accessibility-scan">
       <div class="hero-inner">
         <p class="eyebrow">ADA &amp; WCAG 2.2 AA <span aria-hidden="true">&middot;</span> Section 508 <span aria-hidden="true">&middot;</span> EAA / AODA / UK</p>
         <h1>Website Accessibility Audits &amp; Fixes.<br><span class="hero-highlight">Manual Testing. Real Code Changes.</span></h1>
         <p class="hero-subtitle">Work directly with an accessibility specialist on a manual audit, practical WCAG 2.2 AA fixes, and retesting for your WordPress, Shopify, Magento, or custom website.</p>
         <div class="hero-person">
-          <img src="images/profilehp.jpg" alt="Himanshu Pandey" width="48" height="48" loading="eager">
+          <img src="images/profilehp.jpg" alt="Himanshu Pandey" width="48" height="48" loading="eager" decoding="async">
           <div>
             <strong>Himanshu Pandey</strong>
             <span>Independent Web Accessibility Specialist</span>
@@ -243,11 +245,17 @@
         <h3>Shopify Accessibility Remediation</h3>
         <div class="case-study-grid">
           <figure class="case-image-wrap">
-            <img src="images/before.png" alt="Website before accessibility remediation" class="audit-image">
+            <picture>
+            <source srcset="images/before.webp" type="image/webp">
+            <img src="images/before.png" alt="Website before accessibility remediation" class="audit-image" width="436" height="503" loading="lazy" decoding="async">
+          </picture>
             <figcaption>Before</figcaption>
           </figure>
           <figure class="case-image-wrap">
-            <img src="images/after.png" alt="Website after accessibility remediation" class="audit-image">
+            <picture>
+            <source srcset="images/after.webp" type="image/webp">
+            <img src="images/after.png" alt="Website after accessibility remediation" class="audit-image" width="466" height="496" loading="lazy" decoding="async">
+          </picture>
             <figcaption>After</figcaption>
           </figure>
         </div>
