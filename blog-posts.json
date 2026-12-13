@@ -38,12 +38,12 @@
         "type": "h2",
         "text": "Why You Should Audit and Remediate Before Filling Out a VPAT"
       },
-      "Procurement teams verify VPAT claims. Submitting an inaccurate ACR—or running only an automated scanner—often leads to failed security/accessibility reviews or lost contracts. Conducting a <a href=\"wcag-accessibility-audit.html\">manual WCAG audit</a> and fixing high-impact keyboard, screen-reader, form, and contrast barriers first puts your product in a much stronger position.",
+      "Procurement teams verify VPAT claims. Submitting an inaccurate ACR—or running only an automated scanner—often leads to failed security/accessibility reviews or lost contracts. Conducting a <a href=\"wcag-accessibility-audit\">manual WCAG audit</a> and fixing high-impact keyboard, screen-reader, form, and contrast barriers first puts your product in a much stronger position.",
       {
         "type": "h2",
         "text": "Get Help Preparing Your Site or Web App for Section 508"
       },
-      "Whether you need pre-VPAT manual testing, React/Next.js or WordPress remediation, or PDF document fixes, review our <a href=\"services.html\">accessibility services</a> or <a href=\"contact.html\">request a scope discussion</a>."
+      "Whether you need pre-VPAT manual testing, React/Next.js or WordPress remediation, or PDF document fixes, review our <a href=\"services\">accessibility services</a> or <a href=\"contact\">request a scope discussion</a>."
     ]
   },
   {
@@ -75,9 +75,9 @@
         "type": "ol",
         "items": [
           "Share the letter with your attorney immediately and note any response deadlines.",
-          "Preserve a baseline record of your site and commission a <a href=\"wcag-accessibility-audit.html\">manual WCAG 2.2 Level AA audit</a> covering the homepage, navigation, forms, and checkout flows.",
+          "Preserve a baseline record of your site and commission a <a href=\"wcag-accessibility-audit\">manual WCAG 2.2 Level AA audit</a> covering the homepage, navigation, forms, and checkout flows.",
           "Prioritize Critical & Serious barriers first—especially keyboard traps, unlabeled form fields, missing checkout labels, broken image alt text, and low color contrast.",
-          "Implement <a href=\"website-accessibility-remediation.html\">code-level remediation</a> directly in your Shopify, WordPress, Webflow, or custom codebase rather than patching with overlays.",
+          "Implement <a href=\"website-accessibility-remediation\">code-level remediation</a> directly in your Shopify, WordPress, Webflow, or custom codebase rather than patching with overlays.",
           "Retest every fixed interaction with NVDA, JAWS, VoiceOver, and keyboard-only navigation, and keep a dated remediation log."
         ]
       },
@@ -99,7 +99,7 @@
         "type": "h2",
         "text": "Need Rapid US ADA Audit & Remediation Support?"
       },
-      "I work directly with US small businesses, ecommerce brands, and agencies with **EST & PST business-hours overlap**. Explore our <a href=\"ada-website-compliance.html\">ADA website compliance support</a>, view <a href=\"pricing.html\">structured pricing</a>, or <a href=\"contact.html\">contact me for a priority review</a>."
+      "I work directly with US small businesses, ecommerce brands, and agencies with **EST & PST business-hours overlap**. Explore our <a href=\"ada-website-compliance\">ADA website compliance support</a>, view <a href=\"pricing\">structured pricing</a>, or <a href=\"contact\">contact me for a priority review</a>."
     ]
   },
   {
@@ -154,7 +154,7 @@
         "type": "h2",
         "text": "Switching Off an Overlay? Here Is How to Transition Safely"
       },
-      "If you currently run an overlay widget and want real, durable compliance without breaking your design, start with a <a href=\"wcag-accessibility-audit.html\">manual WCAG accessibility audit</a> or <a href=\"website-accessibility-remediation.html\">code-level remediation sprint</a>. You can also <a href=\"contact.html\">request a free 3-issue teardown</a> to see real barriers on your highest-value page."
+      "If you currently run an overlay widget and want real, durable compliance without breaking your design, start with a <a href=\"wcag-accessibility-audit\">manual WCAG accessibility audit</a> or <a href=\"website-accessibility-remediation\">code-level remediation sprint</a>. You can also <a href=\"contact\">request a free 3-issue teardown</a> to see real barriers on your highest-value page."
     ]
   },
   {
@@ -237,7 +237,7 @@
         "type": "h2",
         "text": "Next Steps for Your Store"
       },
-      "Start by testing one collection page, one product page, and your cart drawer without using a mouse. Need help fixing Shopify Liquid or WooCommerce templates? Explore our <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a>, <a href=\"wordpress-accessibility-fixes.html\">WordPress &amp; WooCommerce fixes</a>, or <a href=\"contact.html\">request a free 3-issue store teardown</a>."
+      "Start by testing one collection page, one product page, and your cart drawer without using a mouse. Need help fixing Shopify Liquid or WooCommerce templates? Explore our <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a>, <a href=\"wordpress-accessibility-fixes\">WordPress &amp; WooCommerce fixes</a>, or <a href=\"contact\">request a free 3-issue store teardown</a>."
     ]
   },
   {
@@ -284,7 +284,7 @@
       },
       {
         "type": "code",
-        "text": "<!-- Avoid: Div soup -->\n<div class=\"header\">\n  <div class=\"nav\">\n    <div class=\"nav-item\" onclick=\"go('/services')\">Services</div>\n  </div>\n</div>\n<div class=\"content\">\n  <div class=\"big-title\">WCAG Audits</div>\n</div>\n\n<!-- Better: Semantic HTML -->\n<header>\n  <nav aria-label=\"Main navigation\">\n    <ul>\n      <li><a href=\"/services.html\">Services</a></li>\n    </ul>\n  </nav>\n</header>\n<main>\n  <h1>WCAG Audits</h1>\n</main>"
+        "text": "<!-- Avoid: Div soup -->\n<div class=\"header\">\n  <div class=\"nav\">\n    <div class=\"nav-item\" onclick=\"go('/services')\">Services</div>\n  </div>\n</div>\n<div class=\"content\">\n  <div class=\"big-title\">WCAG Audits</div>\n</div>\n\n<!-- Better: Semantic HTML -->\n<header>\n  <nav aria-label=\"Main navigation\">\n    <ul>\n      <li><a href=\"/services\">Services</a></li>\n    </ul>\n  </nav>\n</header>\n<main>\n  <h1>WCAG Audits</h1>\n</main>"
       },
       {
         "type": "h2",
@@ -295,7 +295,7 @@
         "type": "h2",
         "text": "Why Semantic HTML Boosts Both Accessibility and SEO"
       },
-      "Screen readers and search engine bots read your DOM in remarkably similar ways. Clean landmarks, a single clear `<h1>`, logical `<h2>`/`<h3>` subheadings, and semantic lists help Google understand your page hierarchy—while making navigation effortless for assistive technology users. Explore our <a href=\"../services.html\">accessibility services</a> or run our <a href=\"../accessibility-checker.html\">free website accessibility self-check</a> to inspect your site's structure."
+      "Screen readers and search engine bots read your DOM in remarkably similar ways. Clean landmarks, a single clear `<h1>`, logical `<h2>`/`<h3>` subheadings, and semantic lists help Google understand your page hierarchy—while making navigation effortless for assistive technology users. Explore our <a href=\"../services\">accessibility services</a> or run our <a href=\"../accessibility-checker\">free website accessibility self-check</a> to inspect your site's structure."
     ]
   },
   {
@@ -337,11 +337,11 @@
       },
       {
         "type": "code",
-        "text": "<!-- Avoid -->\n<p>To see our audit packages, <a href=\"pricing.html\">click here</a>.</p>\n\n<!-- Accessible -->\n<p>Review our <a href=\"pricing.html\">WCAG audit and remediation pricing</a>.</p>"
+        "text": "<!-- Avoid -->\n<p>To see our audit packages, <a href=\"pricing\">click here</a>.</p>\n\n<!-- Accessible -->\n<p>Review our <a href=\"pricing\">WCAG audit and remediation pricing</a>.</p>"
       },
       {
         "type": "code",
-        "text": "<!-- Avoid in blog/product cards -->\n<h3>WordPress Accessibility Fixes</h3>\n<a href=\"wordpress-accessibility-fixes.html\">Read more</a>\n\n<!-- Accessible -->\n<h3><a href=\"wordpress-accessibility-fixes.html\">WordPress Accessibility Fixes</a></h3>\n<p>Fix theme, plugin, and WooCommerce barriers.</p>"
+        "text": "<!-- Avoid in blog/product cards -->\n<h3>WordPress Accessibility Fixes</h3>\n<a href=\"wordpress-accessibility-fixes\">Read more</a>\n\n<!-- Accessible -->\n<h3><a href=\"wordpress-accessibility-fixes\">WordPress Accessibility Fixes</a></h3>\n<p>Fix theme, plugin, and WooCommerce barriers.</p>"
       },
       {
         "type": "h2",
@@ -361,12 +361,12 @@
         "type": "h2",
         "text": "How Accessible Link Text Also Improves SEO"
       },
-      "Search engines use anchor text to understand what the linked page is about. Replacing 'click here' with descriptive phrases like '<a href=\"wcag-accessibility-audit.html\">manual WCAG accessibility audit</a>' or '<a href=\"ada-website-compliance.html\">ADA website compliance support</a>' gives both assistive technologies and search crawlers clear, unambiguous signals.",
+      "Search engines use anchor text to understand what the linked page is about. Replacing 'click here' with descriptive phrases like '<a href=\"wcag-accessibility-audit\">manual WCAG accessibility audit</a>' or '<a href=\"ada-website-compliance\">ADA website compliance support</a>' gives both assistive technologies and search crawlers clear, unambiguous signals.",
       {
         "type": "h2",
         "text": "How to Audit Your Links Today"
       },
-      "Open NVDA (Insert + F7) or VoiceOver (Rotor -> Links) on your homepage and service pages. If any link in the list doesn't make sense on its own, rewrite it. For a broader check, try our <a href=\"accessibility-checker.html\">free website accessibility self-check</a> or <a href=\"contact.html\">request a manual review</a>."
+      "Open NVDA (Insert + F7) or VoiceOver (Rotor -> Links) on your homepage and service pages. If any link in the list doesn't make sense on its own, rewrite it. For a broader check, try our <a href=\"accessibility-checker\">free website accessibility self-check</a> or <a href=\"contact\">request a manual review</a>."
     ]
   },
   {
@@ -385,7 +385,7 @@
       "Start by checking the pages that matter most: homepage, contact page, checkout or booking flow, lead forms, pricing pages, and any page that gets organic traffic. WCAG compliance is not only about passing an automated score. You need to confirm that real users can navigate, understand, and complete tasks.",
       "Run an automated scan with tools such as WAVE, axe DevTools, Lighthouse, or Accessibility Insights. Look for missing labels, empty buttons, poor color contrast, missing alt text, duplicate IDs, skipped headings, and ARIA errors. Treat this as a starting point, not proof of compliance.",
       "Next, test the page with only the keyboard. Use Tab, Shift + Tab, Enter, Space, and Escape. Every link, button, menu, modal, and form field should be reachable and usable. The visible focus indicator should be easy to see.",
-      "Review headings, image alt text, link text, form labels, error messages, and color contrast. These are common issues on business websites and are often fast to fix. If you need a deeper review, request a <a href=\"wcag-accessibility-audit.html\">professional WCAG accessibility audit</a> or <a href=\"contact.html\">contact me for help</a>."
+      "Review headings, image alt text, link text, form labels, error messages, and color contrast. These are common issues on business websites and are often fast to fix. If you need a deeper review, request a <a href=\"wcag-accessibility-audit\">professional WCAG accessibility audit</a> or <a href=\"contact\">contact me for help</a>."
     ]
   },
   {
@@ -404,7 +404,7 @@
       "Small business websites usually need a focused WCAG checklist, not a giant technical document. Start with the pages that drive leads and sales, then check the accessibility barriers most likely to stop users from contacting you.",
       "Check that every image has useful alt text or an empty alt attribute when decorative. Confirm that headings follow a logical order, buttons have clear names, links make sense out of context, and important content is not communicated by color alone.",
       "Test every form field for a visible label, helpful error messages, required field instructions, and keyboard access. Contact forms, checkout forms, appointment forms, and newsletter forms should be tested carefully because they directly affect conversions.",
-      "Use this checklist as a first pass, then connect it to a deeper <a href=\"wcag-accessibility-audit.html\">WCAG audit service</a>. For ongoing learning, read the <a href=\"blog.html#website-accessibility-audit-checklist-for-beginners\">website accessibility audit checklist</a>."
+      "Use this checklist as a first pass, then connect it to a deeper <a href=\"wcag-accessibility-audit\">WCAG audit service</a>. For ongoing learning, read the <a href=\"blog#website-accessibility-audit-checklist-for-beginners\">website accessibility audit checklist</a>."
     ]
   },
   {
@@ -423,7 +423,7 @@
       "For small businesses, ADA website accessibility usually begins with making sure people with disabilities can use key pages and complete important actions. Focus on practical barriers first: contact forms, booking tools, menus, ecommerce flows, and downloadable documents.",
       "Check whether the website works without a mouse. Users should be able to tab through the page, see where focus is, open and close menus, submit forms, and access all important links and buttons.",
       "Review text contrast, alt text, headings, form labels, error messages, video captions, and PDFs. These issues create real access barriers and often appear on small business websites built with templates or page builders.",
-      "If you want help prioritizing risk areas, visit my <a href=\"ada-website-compliance.html\">ADA website compliance support</a> page or <a href=\"contact.html\">request a website accessibility review</a>."
+      "If you want help prioritizing risk areas, visit my <a href=\"ada-website-compliance\">ADA website compliance support</a> page or <a href=\"contact\">request a website accessibility review</a>."
     ]
   },
   {
@@ -442,7 +442,7 @@
       "The best way to fix accessibility issues is to group them by user impact. Start with blockers that prevent people from using navigation, forms, checkout, account login, or contact flows.",
       "Fix labels first. Every form input needs a programmatic label, and every button needs an accessible name. Replace vague links such as click here with descriptive link text that explains the destination or action.",
       "Then fix keyboard access. Make sure interactive elements can be reached and operated with the keyboard, focus is visible, and users are not trapped in menus or dialogs.",
-      "Finally, improve content structure with proper headings, meaningful alt text, readable contrast, and clear error messages. For hands-on help, see my <a href=\"website-accessibility-remediation.html\">website accessibility remediation service</a>."
+      "Finally, improve content structure with proper headings, meaningful alt text, readable contrast, and clear error messages. For hands-on help, see my <a href=\"website-accessibility-remediation\">website accessibility remediation service</a>."
     ]
   },
   {
@@ -461,7 +461,7 @@
       "The same WCAG problems appear again and again on business websites. The most common issues are low color contrast, missing alt text, missing form labels, vague link text, empty buttons, skipped headings, and poor keyboard focus.",
       "Interactive components create another group of failures. Menus, sliders, accordions, popups, cookie banners, and booking widgets often look fine visually but fail for keyboard or screen reader users.",
       "Forms are especially important because they affect leads. A form can fail accessibility when labels are missing, error messages are unclear, required fields depend on color alone, or the submit button cannot be reached with the keyboard.",
-      "If your scan shows many of these issues, start with a <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a> so the findings are prioritized instead of overwhelming."
+      "If your scan shows many of these issues, start with a <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a> so the findings are prioritized instead of overwhelming."
     ]
   },
   {
@@ -480,7 +480,7 @@
       "A beginner accessibility audit should cover the pages that users rely on most. Audit the homepage, service pages, blog templates, contact form, pricing page, checkout flow, and any embedded tools.",
       "Use this order: automated scan, keyboard test, heading review, link review, image alt text review, form review, contrast check, mobile zoom check, and screen reader spot check.",
       "Document each issue with the page URL, issue description, screenshot, WCAG category when known, user impact, severity, and suggested fix. This makes remediation easier for developers and business owners.",
-      "If you want a done-for-you version, I can provide a <a href=\"wcag-accessibility-audit.html\">manual accessibility audit</a> with prioritized findings and remediation guidance."
+      "If you want a done-for-you version, I can provide a <a href=\"wcag-accessibility-audit\">manual accessibility audit</a> with prioritized findings and remediation guidance."
     ]
   },
   {
@@ -498,9 +498,9 @@
     "body": [
       "WordPress accessibility issues often come from themes, plugins, page builders, and content editing habits. A site can look polished while still being hard to use with a keyboard or screen reader.",
       "Start with the theme. Check headings, menu behavior, focus indicators, button names, contrast, and mobile navigation. Then test plugins such as forms, popups, sliders, appointment tools, and ecommerce add-ons.",
-      "If theme or plugin barriers need hands-on remediation, review my <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes for themes, plugins, and WooCommerce</a>.",
+      "If theme or plugin barriers need hands-on remediation, review my <a href=\"wordpress-accessibility-fixes\">WordPress accessibility fixes for themes, plugins, and WooCommerce</a>.",
       "Content matters too. Add meaningful alt text, avoid vague links, use headings in order, and make sure PDFs or downloads are accessible. Page builders can create layout-heavy pages that need careful review.",
-      "For help with theme, plugin, and content fixes, visit my <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> page."
+      "For help with theme, plugin, and content fixes, visit my <a href=\"wordpress-accessibility-fixes\">WordPress accessibility fixes</a> page."
     ]
   },
   {
@@ -518,9 +518,9 @@
     "body": [
       "To make a WordPress website more ADA accessible, start with WCAG-based testing. Automated plugins can help find issues, but they cannot fully verify real keyboard access, screen reader usability, or form behavior.",
       "Choose an accessibility-ready theme when possible, then test the actual pages you publish. Many problems appear after adding page builder sections, sliders, popups, forms, and third-party embeds.",
-      "For practical help correcting these theme, plugin, and form barriers, see the <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility remediation service</a>.",
+      "For practical help correcting these theme, plugin, and form barriers, see the <a href=\"wordpress-accessibility-fixes\">WordPress accessibility remediation service</a>.",
       "Fix the essentials first: labels, headings, alt text, color contrast, focus styles, descriptive links, accessible menus, and form errors. Then retest the key user journeys.",
-      "If your WordPress site needs hands-on help, see <a href=\"wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> or <a href=\"contact.html\">send your website for review</a>."
+      "If your WordPress site needs hands-on help, see <a href=\"wordpress-accessibility-fixes\">WordPress accessibility fixes</a> or <a href=\"contact\">send your website for review</a>."
     ]
   },
   {
@@ -539,7 +539,7 @@
       "Accessibility audit tools are useful for finding obvious issues quickly. WAVE, axe DevTools, Lighthouse, and Accessibility Insights can identify problems such as missing labels, low contrast, empty buttons, and ARIA mistakes.",
       "Do not rely on a single score. Automated tools only catch part of accessibility issues. They cannot fully judge whether alt text is meaningful, whether instructions are clear, or whether a user can complete a full task.",
       "Use tools in this order: scan the page, fix clear technical errors, test keyboard navigation, review content manually, then retest. Keep a record of what was fixed and what still needs manual review.",
-      "For a complete review that combines tools with manual testing, request a <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a>."
+      "For a complete review that combines tools with manual testing, request a <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a>."
     ]
   },
   {
@@ -558,7 +558,7 @@
       "Free accessibility tools are a good first step for website owners. Use WAVE for visual issue review, axe DevTools for code-level findings, Lighthouse for quick checks, and Accessibility Insights for guided testing.",
       "For color contrast, use a contrast checker and test text, buttons, form errors, navigation links, and footer content. Low contrast often appears in secondary text, placeholder text, disabled states, and brand-colored buttons.",
       "For keyboard testing, no tool is required. Use Tab, Shift + Tab, Enter, Space, and Escape. If you cannot reach or operate something with the keyboard, that issue needs attention.",
-      "After using free tools, review the <a href=\"blog.html#website-accessibility-audit-checklist-for-beginners\">beginner accessibility audit checklist</a> or request a <a href=\"contact.html\">manual accessibility review</a>."
+      "After using free tools, review the <a href=\"blog#website-accessibility-audit-checklist-for-beginners\">beginner accessibility audit checklist</a> or request a <a href=\"contact\">manual accessibility review</a>."
     ]
   },
   {
@@ -598,7 +598,7 @@
           "Can you leave every component and continue through the task without getting trapped?"
         ]
       },
-      "For a more detailed keyboard-only procedure, follow the <a href=\"blog/keyboard-navigation-accessibility-checklist.html\">keyboard accessibility checklist</a>.",
+      "For a more detailed keyboard-only procedure, follow the <a href=\"blog/keyboard-navigation-accessibility-checklist\">keyboard accessibility checklist</a>.",
       {
         "type": "h2",
         "text": "3. Check Headings, Links, and Page Structure"
@@ -613,7 +613,7 @@
         "type": "h2",
         "text": "5. Review Images and Color Contrast"
       },
-      "Check whether informative images have alternatives that convey their purpose, decorative images are ignored by assistive technology, and image-only links describe their destination. Check text, links, controls, and focus indicators against their backgrounds; do not rely on color alone to communicate status. A <a href=\"wcag-contrast-checker.html\">contrast checker</a> can help measure color pairs, but you still need to review the page in context.",
+      "Check whether informative images have alternatives that convey their purpose, decorative images are ignored by assistive technology, and image-only links describe their destination. Check text, links, controls, and focus indicators against their backgrounds; do not rely on color alone to communicate status. A <a href=\"wcag-contrast-checker\">contrast checker</a> can help measure color pairs, but you still need to review the page in context.",
       {
         "type": "h2",
         "text": "6. Check Zoom and Narrow Screens"
@@ -628,8 +628,8 @@
         "type": "h2",
         "text": "8. Record Findings and Retest"
       },
-      "For each issue, note the page and control, the steps to reproduce it, what happened, what you expected, and who is blocked or delayed. After a fix, repeat the same task with the same input and device, then check nearby interactions for regressions. Use the <a href=\"accessibility-checker.html\">free accessibility self-check</a> as a supplement for common detectable issues.",
-      "Manual checks are one part of a broader review. If you need prioritized findings and remediation guidance, learn about a <a href=\"wcag-accessibility-audit.html\">manual WCAG accessibility audit</a>."
+      "For each issue, note the page and control, the steps to reproduce it, what happened, what you expected, and who is blocked or delayed. After a fix, repeat the same task with the same input and device, then check nearby interactions for regressions. Use the <a href=\"accessibility-checker\">free accessibility self-check</a> as a supplement for common detectable issues.",
+      "Manual checks are one part of a broader review. If you need prioritized findings and remediation guidance, learn about a <a href=\"wcag-accessibility-audit\">manual WCAG accessibility audit</a>."
     ]
   },
   {
@@ -710,7 +710,7 @@
         "type": "h2",
         "text": "Platform Tips: WordPress, Shopify, and Custom HTML"
       },
-      "In WordPress, always add alt text in the Media Library or block settings—especially for featured images and WooCommerce product galleries. In Shopify, set descriptive alt text on every product variant photo in the Shopify Admin rather than relying on theme fallbacks. For custom React or HTML builds, enforce `alt` checks in your linter and include image review in your <a href=\"wcag-accessibility-audit.html\">WCAG accessibility audit</a>.",
+      "In WordPress, always add alt text in the Media Library or block settings—especially for featured images and WooCommerce product galleries. In Shopify, set descriptive alt text on every product variant photo in the Shopify Admin rather than relying on theme fallbacks. For custom React or HTML builds, enforce `alt` checks in your linter and include image review in your <a href=\"wcag-accessibility-audit\">WCAG accessibility audit</a>.",
       {
         "type": "h2",
         "text": "How to Test Alt Text Manually"
@@ -718,12 +718,12 @@
       {
         "type": "ol",
         "items": [
-          "Run our <a href=\"accessibility-checker.html\">free website accessibility self-check</a> or WAVE to spot missing alt attributes.",
+          "Run our <a href=\"accessibility-checker\">free website accessibility self-check</a> or WAVE to spot missing alt attributes.",
           "Read every populated alt text in context: ask yourself, 'If I removed this image, what information would be missing?'",
           "Test key pages with NVDA or VoiceOver to hear how images sound alongside surrounding headings and links."
         ]
       },
-      "Need help auditing images, forms, and interactive components across your site? Explore our <a href=\"services.html\">accessibility services</a> or <a href=\"contact.html\">request a free 3-issue review</a>."
+      "Need help auditing images, forms, and interactive components across your site? Explore our <a href=\"services\">accessibility services</a> or <a href=\"contact\">request a free 3-issue review</a>."
     ]
   },
   {
@@ -814,7 +814,7 @@
         "type": "h2",
         "text": "Next Steps"
       },
-      "Unplug your mouse for five minutes and try completing your main user journey—from homepage to contact form or checkout. If you hit a dead end, read <a href=\"blog/how-to-test-website-accessibility-manually.html\">how to test website accessibility manually</a> or book a <a href=\"wcag-accessibility-audit.html\">manual WCAG accessibility audit</a>."
+      "Unplug your mouse for five minutes and try completing your main user journey—from homepage to contact form or checkout. If you hit a dead end, read <a href=\"blog/how-to-test-website-accessibility-manually\">how to test website accessibility manually</a> or book a <a href=\"wcag-accessibility-audit\">manual WCAG accessibility audit</a>."
     ]
   },
   {
@@ -831,9 +831,9 @@
     ],
     "body": [
       "Color contrast problems are common because designs often use light gray text, low-contrast buttons, subtle links, or brand colors that look good but are difficult to read.",
-      "Use the <a href=\"wcag-contrast-checker.html\">free WCAG contrast checker</a> on body text, headings, navigation links, buttons, form labels, error messages, footer links, and text over images. Do not test only the homepage headline.",
+      "Use the <a href=\"wcag-contrast-checker\">free WCAG contrast checker</a> on body text, headings, navigation links, buttons, form labels, error messages, footer links, and text over images. Do not test only the homepage headline.",
       "Watch for placeholder text, disabled-looking buttons that are still clickable, and hover states that reduce readability. Mobile screens and sunlight can make weak contrast even harder to read.",
-      "Contrast fixes are often quick wins during <a href=\"website-accessibility-remediation.html\">website accessibility remediation</a> and should be checked before and after design changes."
+      "Contrast fixes are often quick wins during <a href=\"website-accessibility-remediation\">website accessibility remediation</a> and should be checked before and after design changes."
     ]
   },
   {
@@ -897,7 +897,7 @@
         "type": "h2",
         "text": "Common WordPress &amp; Ecommerce Form Pitfalls"
       },
-      "Popular WordPress plugins (Contact Form 7, WPForms, Gravity Forms) and Shopify newsletter/checkout forms often ship with placeholder-only inputs, low-contrast error text, or custom select dropdowns that break keyboard navigation. See our <a href=\"../wordpress-accessibility-fixes.html\">WordPress accessibility fixes</a> page or <a href=\"../contact.html\">send us your form URL for a free teardown</a>."
+      "Popular WordPress plugins (Contact Form 7, WPForms, Gravity Forms) and Shopify newsletter/checkout forms often ship with placeholder-only inputs, low-contrast error text, or custom select dropdowns that break keyboard navigation. See our <a href=\"../wordpress-accessibility-fixes\">WordPress accessibility fixes</a> page or <a href=\"../contact\">send us your form URL for a free teardown</a>."
     ]
   },
   {
@@ -1008,7 +1008,7 @@
         ]
       },
       "Automated checkers can help find some detectable problems, but they cannot confirm that a complete shopping journey is usable. Pair scans with manual testing and review third-party apps such as reviews, subscriptions, chat, and promotions because their interfaces can introduce new barriers.",
-      "For Shopify-specific audit and remediation support, explore <a href=\"shopify-accessibility-fixes.html\">Shopify accessibility fixes</a>. You can also use the <a href=\"wcag-contrast-checker.html\">free WCAG contrast checker</a> and follow our <a href=\"blog/how-to-test-website-accessibility-manually.html\">manual accessibility testing guide</a> for additional checks."
+      "For Shopify-specific audit and remediation support, explore <a href=\"shopify-accessibility-fixes\">Shopify accessibility fixes</a>. You can also use the <a href=\"wcag-contrast-checker\">free WCAG contrast checker</a> and follow our <a href=\"blog/how-to-test-website-accessibility-manually\">manual accessibility testing guide</a> for additional checks."
     ]
   }
 ]

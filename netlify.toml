@@ -24,402 +24,483 @@
 # --- ALT TEXT: 19 duplicates → 1 canonical ---
 [[redirects]]
   from = "/blog/accessible-images-why-alt-text-matters-and-how-to-write-it-well.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/better-alt-text-for-service-websites.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-aesthetics-crafting-effective-alt-text-for-a-truly-inclusive-web.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-aesthetics-crafting-impactful-alt-text-for-accessibility.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-aesthetics-crafting-meaningful-alt-text-for-a-more-inclusive-web.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-decoration-crafting-effective-alt-text-for-digital-inclusion.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-decoration-crafting-effective-alt-text-for-true-image-accessibility.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-decoration-crafting-effective-alt-text-for-web-accessibility.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-decoration-crafting-meaningful-alt-text-for-a-truly-inclusive-web.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-image-crafting-effective-alt-text-for-true-accessibility.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-image-crafting-effective-alt-text-for-true-inclusion.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-vision-crafting-effective-alt-text-for-a-more-inclusive-web.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/making-images-accessible-your-guide-to-impactful-alt-text.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/making-your-images-speak-the-power-of-effective-alt-text.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/the-power-of-alt-text-enhancing-web-accessibility-one-image-at-a-time.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/the-power-of-words-mastering-alt-text-for-true-web-inclusion.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/unlock-your-images-why-accessible-alt-text-matters-more-than-you-think.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/unlocking-visuals-the-essential-role-of-meaningful-alt-text.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 [[redirects]]
   from = "/blog/unlocking-your-images-the-power-of-effective-alt-text.html"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
 
 # --- LINK TEXT: 7 duplicates → 1 canonical ---
 [[redirects]]
   from = "/blog/beyond-click-here-crafting-accessible-and-meaningful-link-text.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-click-here-crafting-accessible-link-text-for-all.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-click-here-crafting-truly-accessible-link-text-2026-05-08.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-click-here-crafting-truly-accessible-link-text-2026-05-24.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 [[redirects]]
   from = "/blog/beyond-click-here-crafting-truly-accessible-link-text-2026-05-26.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 [[redirects]]
   from = "/blog/empower-your-users-the-art-of-accessible-link-text.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 [[redirects]]
   from = "/blog/make-every-click-count-the-power-of-descriptive-link-text.html"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
 
 # --- KEYBOARD: 5 duplicates → 1 canonical ---
 [[redirects]]
   from = "/blog/beyond-the-mouse-why-keyboard-accessibility-is-non-negotiable.html"
-  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  to = "/blog/keyboard-navigation-accessibility-checklist"
   status = 301
 
 [[redirects]]
   from = "/blog/navigating-the-web-with-just-a-keyboard-why-it-s-essential-for-everyone.html"
-  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  to = "/blog/keyboard-navigation-accessibility-checklist"
   status = 301
 
 [[redirects]]
   from = "/blog/navigating-the-web-with-keys-why-keyboard-accessibility-matters-and-how-to-ace-it.html"
-  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  to = "/blog/keyboard-navigation-accessibility-checklist"
   status = 301
 
 [[redirects]]
   from = "/blog/simple-keyboard-checks-for-business-sites.html"
-  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  to = "/blog/keyboard-navigation-accessibility-checklist"
   status = 301
 
 [[redirects]]
   from = "/blog/unlock-your-website-s-potential-why-keyboard-accessibility-is-non-negotiable.html"
-  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  to = "/blog/keyboard-navigation-accessibility-checklist"
   status = 301
 
 # --- FORM LABELS: 2 duplicates → 1 canonical ---
 [[redirects]]
   from = "/blog/beyond-placeholders-crafting-truly-accessible-form-labels.html"
-  to = "/blog/form-accessibility-checklist-for-wcag-compliance.html"
+  to = "/blog/form-accessibility-checklist-for-wcag-compliance"
   status = 301
 
 [[redirects]]
   from = "/blog/clear-communication-the-essential-role-of-accessible-form-labels.html"
-  to = "/blog/form-accessibility-checklist-for-wcag-compliance.html"
+  to = "/blog/form-accessibility-checklist-for-wcag-compliance"
   status = 301
 
 # --- SEMANTIC HTML: 1 duplicate → 1 canonical ---
 [[redirects]]
   from = "/blog/building-blocks-of-inclusivity-the-power-of-semantic-html.html"
-  to = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility.html"
+  to = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility"
   status = 301
 
-# ============================================================
-# Canonical Extensionless -> .html 301 Redirects
-# ============================================================
+
+# Canonical .html -> clean URL 301 redirects
 
 [[redirects]]
-  from = "/about"
-  to = "/about.html"
+  from = "/about.html"
+  to = "/about"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/accessibility-checker"
-  to = "/accessibility-checker.html"
+  from = "/accessibility-audit.html"
+  to = "/accessibility-audit"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/accessibility-resources"
-  to = "/accessibility-resources.html"
+  from = "/accessibility-checker.html"
+  to = "/accessibility-checker"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/ada-website-compliance"
-  to = "/ada-website-compliance.html"
+  from = "/accessibility-resources.html"
+  to = "/accessibility-resources"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/agency-accessibility-support"
-  to = "/agency-accessibility-support.html"
+  from = "/ada-website-compliance.html"
+  to = "/ada-website-compliance"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/work-with-me"
-  to = "/work-with-me.html"
+  from = "/agency-accessibility-support.html"
+  to = "/agency-accessibility-support"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/eaa-en-301-549"
-  to = "/eaa-en-301-549.html"
+  from = "/aoda-website-compliance.html"
+  to = "/aoda-website-compliance"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/pdf-accessibility"
-  to = "/pdf-accessibility.html"
+  from = "/blog-page-2.html"
+  to = "/blog-page-2"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/aoda-website-compliance"
-  to = "/aoda-website-compliance.html"
+  from = "/blog-page-3.html"
+  to = "/blog-page-3"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog"
-  to = "/blog.html"
+  from = "/blog.html"
+  to = "/blog"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/contact"
-  to = "/contact.html"
+  from = "/blog/accessibility-overlays-vs-manual-wcag-audit.html"
+  to = "/blog/accessibility-overlays-vs-manual-wcag-audit"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/pricing"
-  to = "/pricing.html"
+  from = "/blog/ada-demand-letter-website-audit-and-remediation-guide.html"
+  to = "/blog/ada-demand-letter-website-audit-and-remediation-guide"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/privacy"
-  to = "/privacy.html"
+  from = "/blog/ada-website-compliance-checklist-for-small-businesses.html"
+  to = "/blog/ada-website-compliance-checklist-for-small-businesses"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/refund"
-  to = "/refund.html"
+  from = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  to = "/blog/alt-text-accessibility-best-practices-for-wcag"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/selected-work"
-  to = "/selected-work.html"
+  from = "/blog/best-accessibility-audit-tools-for-website-owners.html"
+  to = "/blog/best-accessibility-audit-tools-for-website-owners"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/services"
-  to = "/services.html"
+  from = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/terms-of-service"
-  to = "/terms-of-service.html"
+  from = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility.html"
+  to = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/wcag-accessibility-audit"
-  to = "/wcag-accessibility-audit.html"
+  from = "/blog/color-contrast-accessibility-checker-guide.html"
+  to = "/blog/color-contrast-accessibility-checker-guide"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/wcag-contrast-checker"
-  to = "/wcag-contrast-checker.html"
+  from = "/blog/common-wcag-failures-found-on-business-websites.html"
+  to = "/blog/common-wcag-failures-found-on-business-websites"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/website-accessibility-remediation"
-  to = "/website-accessibility-remediation.html"
+  from = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce.html"
+  to = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/wordpress-accessibility-fixes"
-  to = "/wordpress-accessibility-fixes.html"
+  from = "/blog/ecommerce-accessibility-checklist-shopify.html"
+  to = "/blog/ecommerce-accessibility-checklist-shopify"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/accessibility-overlays-vs-manual-wcag-audit"
-  to = "/blog/accessibility-overlays-vs-manual-wcag-audit.html"
+  from = "/blog/form-accessibility-checklist-for-wcag-compliance.html"
+  to = "/blog/form-accessibility-checklist-for-wcag-compliance"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/ada-website-compliance-checklist-for-small-businesses"
-  to = "/blog/ada-website-compliance-checklist-for-small-businesses.html"
+  from = "/blog/free-website-accessibility-testing-tools-checklist.html"
+  to = "/blog/free-website-accessibility-testing-tools-checklist"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/alt-text-accessibility-best-practices-for-wcag"
-  to = "/blog/alt-text-accessibility-best-practices-for-wcag.html"
+  from = "/blog/how-to-check-if-your-website-is-wcag-compliant.html"
+  to = "/blog/how-to-check-if-your-website-is-wcag-compliant"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/best-accessibility-audit-tools-for-website-owners"
-  to = "/blog/best-accessibility-audit-tools-for-website-owners.html"
+  from = "/blog/how-to-fix-website-accessibility-issues-beginners-guide.html"
+  to = "/blog/how-to-fix-website-accessibility-issues-beginners-guide"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone"
-  to = "/blog/beyond-click-here-crafting-accessible-link-text-for-everyone.html"
+  from = "/blog/how-to-make-a-wordpress-website-ada-compliant.html"
+  to = "/blog/how-to-make-a-wordpress-website-ada-compliant"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility"
-  to = "/blog/beyond-divs-the-power-of-semantic-html-for-true-web-accessibility.html"
+  from = "/blog/how-to-test-website-accessibility-manually.html"
+  to = "/blog/how-to-test-website-accessibility-manually"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/color-contrast-accessibility-checker-guide"
-  to = "/blog/color-contrast-accessibility-checker-guide.html"
+  from = "/blog/keyboard-navigation-accessibility-checklist.html"
+  to = "/blog/keyboard-navigation-accessibility-checklist"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/common-wcag-failures-found-on-business-websites"
-  to = "/blog/common-wcag-failures-found-on-business-websites.html"
+  from = "/blog/section-508-and-vpat-accessibility-audit-guide.html"
+  to = "/blog/section-508-and-vpat-accessibility-audit-guide"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce"
-  to = "/blog/ecommerce-accessibility-checklist-for-shopify-and-woocommerce.html"
+  from = "/blog/wcag-2-2-checklist-for-small-business-websites.html"
+  to = "/blog/wcag-2-2-checklist-for-small-business-websites"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/ecommerce-accessibility-checklist-shopify"
-  to = "/blog/ecommerce-accessibility-checklist-shopify.html"
+  from = "/blog/website-accessibility-audit-checklist-for-beginners.html"
+  to = "/blog/website-accessibility-audit-checklist-for-beginners"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/form-accessibility-checklist-for-wcag-compliance"
-  to = "/blog/form-accessibility-checklist-for-wcag-compliance.html"
+  from = "/blog/why-accessibility-audits-save-time.html"
+  to = "/blog/why-accessibility-audits-save-time"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/free-website-accessibility-testing-tools-checklist"
-  to = "/blog/free-website-accessibility-testing-tools-checklist.html"
+  from = "/blog/wordpress-accessibility-issues-and-how-to-fix-them.html"
+  to = "/blog/wordpress-accessibility-issues-and-how-to-fix-them"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/how-to-check-if-your-website-is-wcag-compliant"
-  to = "/blog/how-to-check-if-your-website-is-wcag-compliant.html"
+  from = "/contact.html"
+  to = "/contact"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/how-to-fix-website-accessibility-issues-beginners-guide"
-  to = "/blog/how-to-fix-website-accessibility-issues-beginners-guide.html"
+  from = "/eaa-en-301-549.html"
+  to = "/eaa-en-301-549"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/how-to-make-a-wordpress-website-ada-compliant"
-  to = "/blog/how-to-make-a-wordpress-website-ada-compliant.html"
+  from = "/index.html"
+  to = "/"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/how-to-test-website-accessibility-manually"
-  to = "/blog/how-to-test-website-accessibility-manually.html"
+  from = "/pdf-accessibility.html"
+  to = "/pdf-accessibility"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/keyboard-navigation-accessibility-checklist"
-  to = "/blog/keyboard-navigation-accessibility-checklist.html"
+  from = "/pricing.html"
+  to = "/pricing"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/wcag-2-2-checklist-for-small-business-websites"
-  to = "/blog/wcag-2-2-checklist-for-small-business-websites.html"
+  from = "/privacy.html"
+  to = "/privacy"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/website-accessibility-audit-checklist-for-beginners"
-  to = "/blog/website-accessibility-audit-checklist-for-beginners.html"
+  from = "/refund.html"
+  to = "/refund"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/why-accessibility-audits-save-time"
-  to = "/blog/why-accessibility-audits-save-time.html"
+  from = "/selected-work.html"
+  to = "/selected-work"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/wordpress-accessibility-issues-and-how-to-fix-them"
-  to = "/blog/wordpress-accessibility-issues-and-how-to-fix-them.html"
+  from = "/services.html"
+  to = "/services"
   status = 301
-
-# ============================================================
-# Canonical Extensionless -> .html 301 Redirects
-# ============================================================
+  force = true
 
 [[redirects]]
-  from = "/blog/ada-demand-letter-website-audit-and-remediation-guide"
-  to = "/blog/ada-demand-letter-website-audit-and-remediation-guide.html"
+  from = "/shopify-accessibility-fixes.html"
+  to = "/shopify-accessibility-fixes"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/blog/section-508-and-vpat-accessibility-audit-guide"
-  to = "/blog/section-508-and-vpat-accessibility-audit-guide.html"
+  from = "/support.html"
+  to = "/support"
   status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms-of-service.html"
+  to = "/terms-of-service"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you.html"
+  to = "/thank-you"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wcag-accessibility-audit.html"
+  to = "/wcag-accessibility-audit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wcag-contrast-checker.html"
+  to = "/wcag-contrast-checker"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/website-accessibility-remediation.html"
+  to = "/website-accessibility-remediation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/wordpress-accessibility-fixes.html"
+  to = "/wordpress-accessibility-fixes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/work-with-me.html"
+  to = "/work-with-me"
+  status = 301
+  force = true

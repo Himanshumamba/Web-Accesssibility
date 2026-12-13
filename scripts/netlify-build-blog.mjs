@@ -35,12 +35,12 @@ function formatText(value = "") {
   while ((match = anchorPattern.exec(String(value))) !== null) {
     output += formatPlainText(value.slice(lastIndex, match.index));
     let href = match[2].trim();
-    if (href.startsWith("blog.html#")) {
-      href = `../blog/${href.slice("blog.html#".length)}.html`;
+    if (href.startsWith("blog.html#") || href.startsWith("blog#")) {
+      href = `../blog/${href.slice(href.indexOf("#") + 1)}`;
     } else if (/^https?:\/\//i.test(href)) {
       // Keep vetted external destinations unchanged.
     } else {
-      href = `../${href.replace(/^\.\//, "")}`;
+      href = `../${href.replace(/^\.\//, "").replace(/\.html(?=([?#]|$))/i, "")}`;
     }
     output += `<a href="${escapeHtml(href)}">${formatPlainText(match[3])}</a>`;
     lastIndex = match.index + match[0].length;
@@ -117,7 +117,7 @@ function renderTags(tags = []) {
 function renderArchive(posts) {
   return `<div class="blog-posts">${posts.map((post) => {
     const slug = normalizeSlug(post);
-    const href = `blog/${slug}.html`;
+    const href = `blog/${slug}`;
     const tags = Array.isArray(post.tags) && post.tags.length
       ? `<p class="blog-kicker">${post.tags.slice(0, 2).map(escapeHtml).join(" · ")}</p>`
       : "";
@@ -137,7 +137,7 @@ function renderArchive(posts) {
 }
 
 function archivePageHref(page) {
-  return page === 1 ? "blog.html" : `blog-page-${page}.html`;
+  return page === 1 ? "blog" : `blog-page-${page}`;
 }
 
 function renderPagination(page, pageCount, totalPosts) {
@@ -199,7 +199,7 @@ function renderArchivePage(template, page, posts, pageCount) {
 
   if (page > 1) {
     const pageTitle = `Accessibility Blog | WCAG Tips, ADA Insights & Practical Fixes — Page ${page}`;
-    const pageUrl = `${siteUrl}/blog-page-${page}.html`;
+    const pageUrl = `${siteUrl}/blog-page-${page}`;
     html = html
       .replace("<head>", `<head>\n  <!-- ${generatedArchiveMarker} -->`)
       .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(pageTitle)}</title>`)
@@ -217,7 +217,7 @@ function renderArchivePage(template, page, posts, pageCount) {
 function renderArticle(post, slug) {
   const title = escapeHtml(post.title || "Accessibility Guide");
   const description = escapeHtml(post.excerpt || "Practical website accessibility guidance.");
-  const canonical = `${siteUrl}/blog/${slug}.html`;
+  const canonical = `${siteUrl}/blog/${slug}`;
   const body = Array.isArray(post.body) ? post.body : [];
 
   return `<!DOCTYPE html>
@@ -253,23 +253,23 @@ function renderArticle(post, slug) {
 </head>
 <body class="site-page">
   <header class="site-header">
-    <a class="brand-mark" href="../index.html" aria-label="Himanshu Pandey, home">
+    <a class="brand-mark" href="../" aria-label="Himanshu Pandey, home">
       <span class="brand-monogram" aria-hidden="true">HP</span>
       <span class="brand-text"><strong>Himanshu Pandey</strong><span>Web Accessibility Specialist</span></span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="../index.html">Home</a>
-      <a href="../index.html#services">Services</a>
-      <a href="../index.html#sample-report">Work</a>
-      <a href="../agency-accessibility-support.html">Agency Support</a>
-      <a href="../blog.html" aria-current="page">Insights</a>
-      <a href="../about.html">About</a>
-      <a href="../contact.html">Contact</a>
+      <a href="../">Home</a>
+      <a href="../#services">Services</a>
+      <a href="../#sample-report">Work</a>
+      <a href="../agency-accessibility-support">Agency Support</a>
+      <a href="../blog" aria-current="page">Insights</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
     </nav>
   </header>
   <main>
     <article class="section blog-article">
-      <p class="eyebrow"><a href="../blog.html">Accessibility guides</a></p>
+      <p class="eyebrow"><a href="../blog">Accessibility guides</a></p>
       <h1>${title}</h1>
       <div class="blog-post-meta">
         <time datetime="${escapeHtml(post.date || "")}">${escapeHtml(post.date || "")}</time>
@@ -281,18 +281,18 @@ function renderArticle(post, slug) {
       <div class="article-cta card">
         <h2>Need help fixing an accessibility issue?</h2>
         <p>Request a free review of one page, with three practical findings delivered within 24–48 hours.</p>
-        <a class="btn" href="../contact.html">Request a Free Review</a>
+        <a class="btn" href="../contact">Request a Free Review</a>
       </div>
-      <p><a href="../blog.html">Browse all accessibility guides</a></p>
+      <p><a href="../blog">Browse all accessibility guides</a></p>
     </article>
   </main>
   <footer class="site-footer">
     <p class="footer-copyright">&copy; Himanshu Pandey | Web Accessibility Specialist</p>
     <nav class="footer-navigation" aria-label="Footer links">
-      <a href="../selected-work.html">Anonymized Work</a>
-      <a href="../agency-accessibility-support.html">Agency accessibility support</a>
-      <a href="../blog.html">Accessibility Blog</a>
-      <a href="../wcag-contrast-checker.html">Free WCAG Contrast Checker</a>
+      <a href="../selected-work">Anonymized Work</a>
+      <a href="../agency-accessibility-support">Agency accessibility support</a>
+      <a href="../blog">Accessibility Blog</a>
+      <a href="../wcag-contrast-checker">Free WCAG Contrast Checker</a>
     </nav>
     <p class="footer-social"><a href="https://www.linkedin.com/company/web-accessibility-expert/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p>
   </footer>
@@ -308,18 +308,23 @@ function sitemapEntry(loc, lastmod) {
 function updateSitemap(currentSitemap, posts, archivePageCount) {
   const openTag = currentSitemap.match(/<urlset\b[^>]*>/)?.[0]
     || '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">';
+  const escapedSiteUrl = siteUrl.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const existingEntries = [...currentSitemap.matchAll(/<url>[\s\S]*?<\/url>/g)]
     .map((match) => match[0])
-    .filter((entry) => !entry.includes(`${siteUrl}/blog/`) && !entry.includes(`${siteUrl}/blog-page-`));
+    .filter((entry) => !entry.includes(`${siteUrl}/blog/`) && !entry.includes(`${siteUrl}/blog-page-`))
+    .map((entry) => entry.replace(
+      new RegExp(`<loc>(${escapedSiteUrl}/[^<]*)</loc>`, "g"),
+      (_, loc) => `<loc>${loc.replace(/\.html$/i, "").replace(/\/index$/i, "/").replace("eaa-en:301- 549", "eaa-en-301-549")}</loc>`
+    ));
 
   const postEntries = posts.map((post) => sitemapEntry(
-    `${siteUrl}/blog/${normalizeSlug(post)}.html`,
+    `${siteUrl}/blog/${normalizeSlug(post)}`,
     post.date || new Date().toISOString().slice(0, 10)
   ));
   const archiveEntries = Array.from({ length: Math.max(archivePageCount - 1, 0) }, (_, index) => {
     const page = index + 2;
     const lastmod = posts[index * archivePageSize + archivePageSize]?.date || posts[0]?.date || "";
-    return sitemapEntry(`${siteUrl}/blog-page-${page}.html`, lastmod);
+    return sitemapEntry(`${siteUrl}/blog-page-${page}`, lastmod);
   });
 
   const allEntries = [...existingEntries, ...postEntries, ...archiveEntries];
