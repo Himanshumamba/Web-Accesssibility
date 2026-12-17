@@ -2098,6 +2098,7 @@ p {
 }
 
 .pricing-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
   margin-top: 1.5rem;
 }
@@ -2117,8 +2118,22 @@ p {
   margin-top: 0;
 }
 
-.pricing-card .btn {
+.pricing-card > .btn {
   margin-top: auto;
+  width: 100%;
+  white-space: normal;
+}
+
+.pricing-card .hero-actions {
+  align-items: stretch;
+  justify-content: flex-start;
+  margin: auto 0 0;
+}
+
+.pricing-card .hero-actions .btn {
+  flex: 1 1 12rem;
+  margin-top: 0;
+  white-space: normal;
 }
 
 .site-page .pricing-card > p {
@@ -2397,6 +2412,12 @@ p {
 
 .site-page .section {
   max-width: 1100px;
+}
+
+@media (max-width: 720px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .site-page pre {
