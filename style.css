@@ -1316,10 +1316,17 @@ p {
   line-height: 1.6;
 }
 
-.homepage .hero-actions {
-  max-width: 900px;
+.homepage-hero .hero-actions {
+  max-width: 540px;
   margin: 1.6rem auto 0.8rem;
-  gap: 0.75rem;
+  flex-wrap: nowrap;
+  gap: 0.8rem;
+}
+
+.homepage-hero .hero-actions .btn {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: none;
 }
 
 .homepage .hero-person {
@@ -1389,6 +1396,26 @@ p {
   margin: 1rem auto 0;
   color: #747485;
   font-size: 0.9rem;
+}
+
+.homepage-hero .hero-action-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+}
+
+.homepage-hero .hero-action-links a {
+  color: #6924df;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.homepage-hero .hero-action-links a:hover {
+  color: #5419c2;
 }
 
 .homepage .section.trust-bar {
@@ -2198,6 +2225,17 @@ p {
   .homepage-hero h1 {
     font-size: clamp(2.35rem, 10vw, 3.5rem);
     letter-spacing: -0.04em;
+  }
+
+  .homepage-hero .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .homepage-hero .hero-actions .btn {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 22rem;
   }
 
   .homepage .trust-grid {
