@@ -1,5 +1,90 @@
 [
   {
+    "id": "shopify-accessibility-common-issues-and-fixes-2026-12-21",
+    "slug": "shopify-accessibility-common-issues-and-fixes",
+    "title": "Shopify Accessibility: Common Issues and Fixes (2026)",
+    "date": "2026-12-21",
+    "excerpt": "A practical 2026 guide to Shopify accessibility issues, WCAG 2.2 fixes, theme and app barriers, keyboard testing, cart and checkout checks, and retesting.",
+    "readTime": "10 min read",
+    "tags": [
+      "Shopify Accessibility",
+      "WCAG 2.2",
+      "Ecommerce",
+      "Shopify Audit",
+      "Accessibility Remediation"
+    ],
+    "body": [
+      {
+        "type": "h2",
+        "text": "Where Shopify Accessibility Barriers Usually Come From"
+      },
+      "A Shopify store can meet basic visual design expectations and still block customers from finding products, changing options, completing a cart, or reaching checkout. Common barriers are introduced by the theme, apps, third-party widgets, Liquid templates, custom JavaScript, or decisions made during content management.",
+      "A useful accessibility review therefore covers the complete shopping journey rather than only the home page. Test collection pages, product variants, search, filters, the cart, checkout, account pages, and any embedded tools used by the store.",
+      {
+        "type": "h2",
+        "text": "1. Navigation and Mobile Menus"
+      },
+      "Mobile menus, mega menus, and account navigation must work without a mouse. A keyboard user should be able to reach every menu item, understand the expanded or collapsed state, and leave an open menu with Escape or a clearly named close control.",
+      {
+        "type": "ul",
+        "items": [
+          "Use native links and buttons for navigation and disclosures.",
+          "Keep focus visible and do not hide focused controls behind sticky headers or banners.",
+          "Move focus into and out of dialogs or drawers predictably.",
+          "Do not rely on hover, color, or an icon alone to communicate menu state."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "2. Collection and Product Pages"
+      },
+      "Collections often contain filters, sorting controls, pagination, promotional banners, and a large number of repeated product cards. Give each control a persistent label or accessible name, keep the focus order logical, and announce dynamic search or filter results without unexpectedly moving focus.",
+      "Product galleries need keyboard-operable controls and useful image alternatives. Describe informative product images, but mark decorative badges and repetitive visual elements as decorative. Variant controls should communicate the chosen size, color, or other option in text and to assistive technology.",
+      {
+        "type": "h2",
+        "text": "3. Forms, Validation, and Cart Updates"
+      },
+      "Use visible labels for search fields, account forms, discount fields, quantity controls, and checkout fields. Associate validation messages with the relevant control and explain the problem in words. Dynamic cart updates should be announced where they help, while actions such as remove and decrease quantity should have explicit names.",
+      {
+        "type": "code",
+        "text": "<label for=\"quantity\">Quantity</label>\n<input id=\"quantity\" name=\"quantity\" type=\"number\" min=\"1\" value=\"1\"\n       aria-describedby=\"quantity-help\">\n<p id=\"quantity-help\">Choose a whole number between 1 and 10.</p>"
+      },
+      {
+        "type": "h2",
+        "text": "4. Checkout and Third-Party Apps"
+      },
+      "Theme fixes do not always reach Shopify checkout or every app iframe. Confirm what customization is available on the store plan and identify third-party components that remain outside the theme. Test shipping choices, payment controls, discount fields, error summaries, confirmation messages, and the return path after a successful purchase.",
+      "Subscriptions, reviews, chat, currency converters, popups, and recommendation tools can add separate keyboard and screen reader barriers. Include these apps in the review when they are used in the tested journey.",
+      {
+        "type": "h2",
+        "text": "5. Contrast, Zoom, and Touch Targets"
+      },
+      "Check normal text for at least 4.5:1 contrast, large text for at least 3:1, and meaningful controls or graphics for an appropriate 3:1 contrast against adjacent colors. Test hover, focus, selected, disabled, and error states too.",
+      "At 200 percent zoom and narrow mobile widths, content should reflow without clipped text or two-dimensional scrolling for the primary shopping tasks. Do not let banners, cookie notices, chat widgets, or sticky navigation obscure focused controls.",
+      {
+        "type": "h2",
+        "text": "A Practical Shopify Accessibility Test"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Choose representative journeys: product discovery, variant selection, cart, checkout, account access, and returns or support.",
+          "Run an automated scan to find detectable markup, label, and contrast issues.",
+          "Complete each journey with the mouse and then with only the keyboard.",
+          "Spot-check the same journeys with a screen reader, NVDA or JAWS on Windows, or VoiceOver on Apple devices.",
+          "Record each barrier with the URL or template, steps to reproduce, user impact, WCAG criterion, and proposed fix.",
+          "Fix the shared theme or app component and retest nearby states and user flows."
+        ]
+      },
+      "Automated scans are useful, but they cannot prove that a product selector, cart drawer, or checkout is usable. Manual testing is essential for keyboard operation, focus management, screen reader announcements, reading order, and meaningful content.",
+      {
+        "type": "h2",
+        "text": "Next Steps"
+      },
+      "Start with one collection page, one product page, and the cart-to-checkout flow. If you need hands-on support, review <a href=\"shopify-accessibility-fixes\">Shopify accessibility fixes</a>, <a href=\"wcag-accessibility-audit\">manual WCAG audits</a>, or <a href=\"website-accessibility-remediation\">website accessibility remediation</a>. You can also <a href=\"contact\">request a fixed scope and quote</a> before work begins."
+    ]
+  },
+  {
     "id": "how-to-explain-accessibility-fixes-to-developers-without-slowing-delivery-2026-12-04",
     "slug": "how-to-explain-accessibility-fixes-to-developers-without-slowing-delivery",
     "title": "How to Explain Accessibility Fixes to Developers Without Slowing Delivery",
