@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>Shopify Cart &amp; Checkout Accessibility Fixes | WCAG Audit</title>
+  <meta name="description" content="Shopify cart drawer and checkout accessibility: keyboard access, focus behavior, status announcements, and form labels. Manual WCAG review from $149, subject to store configuration.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://websiteaccessibilityfix.com/shopify-cart-checkout-accessibility">
+  <meta property="og:title" content="Shopify Cart &amp; Checkout Accessibility Fixes | WCAG Audit">
+  <meta property="og:description" content="Manual WCAG review of Shopify cart drawers, variant and quantity controls, and the path toward checkout, with code-level fixes where the store configuration allows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://websiteaccessibilityfix.com/shopify-cart-checkout-accessibility">
+  <meta property="og:image" content="https://websiteaccessibilityfix.com/images/web_accessibility_expert.png">
+  <meta property="og:image:alt" content="Himanshu Pandey - Web Accessibility Specialist">
+  <script defer src="analytics.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261227-2">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Shopify Cart and Checkout Accessibility",
+  "provider": {"@type": "Person", "name": "Himanshu Pandey", "jobTitle": "Web Accessibility Specialist", "url": "https://websiteaccessibilityfix.com/about"},
+  "url": "https://websiteaccessibilityfix.com/shopify-cart-checkout-accessibility",
+  "description": "Manual WCAG 2.2 AA review and code-level fixes for Shopify cart drawers, product controls, and the path toward checkout, where the store configuration allows.",
+  "areaServed": ["United States", "United Kingdom", "European Union", "Canada", "Australia"],
+  "serviceType": "Shopify Accessibility Audit and Remediation"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Can you fix checkout accessibility on Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "I can review the checkout journey and address issues where the store configuration allows. Available changes depend on the Shopify plan, checkout extensions, and third-party tools involved, so I confirm feasibility before quoting."}},
+    {"@type": "Question", "name": "Can you audit Shopify Plus stores?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Shopify and Shopify Plus storefronts can be reviewed. The exact scope depends on the theme, apps, checkout setup, and the access available for the project."}},
+    {"@type": "Question", "name": "Can I start with just the cart page or drawer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Start with the $149 24-Hour Page Rescue for one page and one agreed task, or a $499 focused audit of one important user journey such as completing a purchase. The scope and fee are agreed before paid work begins."}},
+    {"@type": "Question", "name": "Does a Shopify accessibility audit guarantee ADA compliance?", "acceptedAnswer": {"@type": "Answer", "text": "No. An audit and remediation project can test and address agreed WCAG criteria, but it is not legal advice or a guarantee of legal compliance. Consult qualified counsel about legal obligations."}}
+  ]
+}
+</script>
+</head>
+
+<body class="site-page shopify-cart-checkout-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand-mark" href="/" aria-label="Himanshu Pandey, home">
+      <span class="brand-monogram" aria-hidden="true">HP</span>
+      <span class="brand-text"><strong>Himanshu Pandey</strong><span>Web Accessibility Specialist</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="selected-work">Work</a>
+      <a href="work-with-me">Work With Me</a>
+      <a href="accessibility-audit">Free Page Scan</a>
+      <a href="blog">Insights</a>
+      <a href="about">About</a>
+      <a href="contact">Contact</a>
+      <a class="nav-cta" href="https://calendly.com/hphimeshpandey/15-min-discovery-call" target="_blank" rel="noopener noreferrer">Book a Call</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <p class="eyebrow">Shopify &amp; Shopify Plus cart and checkout</p>
+      <h1>Shopify Cart and Checkout Accessibility Fixes</h1>
+      <p class="section-intro">Manual WCAG 2.2 AA review of your cart drawer, product controls, and the path from product selection toward checkout — with prioritized findings, code-level fixes in your theme where the store configuration allows, and retesting of the affected interactions.</p>
+      <div class="hero-actions">
+        <a href="/#scanForm" class="btn">Request a Free 3-Issue Review</a>
+        <a href="pricing" class="btn btn-secondary">View Pricing — From $149</a>
+      </div>
+      <p><strong>Platform note:</strong> available changes depend on your Shopify plan, checkout extensions, apps, and theme access. Feasibility is confirmed during scoping, before any quote is agreed.</p>
+    </section>
+
+    <section class="section">
+      <h2>What is covered in the cart and checkout journey</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Cart drawers and dialogs</h3>
+          <p>Opening, closing, and leaving the cart drawer with a keyboard; focus behavior while it is open, Escape to close where applicable, focus restoration on close, visible focus, and accessible names for controls.</p>
+        </article>
+        <article class="card">
+          <h3>Cart status announcements</h3>
+          <p>Whether quantity changes, item additions, and cart updates are announced appropriately, instead of happening silently for screen-reader users.</p>
+        </article>
+        <article class="card">
+          <h3>Product and quantity controls</h3>
+          <p>Variant selectors, quantity controls, image alternatives, labels, and validation on the controls customers use to choose a product.</p>
+        </article>
+        <article class="card">
+          <h3>Forms and errors toward checkout</h3>
+          <p>Programmatic labels, required-field indications, error identification in text, and focus on errors — for the parts of the journey your store configuration allows review of.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Sample proof: anonymized Shopify remediation</h2>
+      <p>In an anonymized Shopify example, keyboard navigation, focus behavior, and interactive controls made parts of the storefront difficult to use. The delivered work improved keyboard interaction, visible focus, semantic HTML, ARIA, and accessible component behavior, and the affected interaction flow was retested while preserving the original visual design.</p>
+      <p>See the <a href="sample-report">sample accessibility remediation report</a> for the before-and-after screenshots and summary, or the full <a href="shopify-accessibility-fixes">Shopify accessibility fixes</a> service page for theme and product-page scope.</p>
+    </section>
+
+    <section class="section">
+      <h2>Start with one journey</h2>
+      <div class="cards pricing-grid">
+        <article class="card pricing-card">
+          <p class="blog-kicker">One page, one task</p>
+          <h3>24-Hour Page Rescue — $149</h3>
+          <p>Manual keyboard and screen-reader review of one important page, with up to three prioritized findings and practical fix guidance, delivered within 24 hours after scope and access approval.</p>
+          <a href="contact?service=24-hour-page-rescue" class="btn">Request the Page Rescue</a>
+        </article>
+        <article class="card pricing-card">
+          <p class="blog-kicker">One complete journey</p>
+          <h3>Focused Site Audit — $499</h3>
+          <p>Manual review of an agreed set of templates or one important user journey, such as completing a purchase, with prioritized findings, screenshots, and practical fix guidance, usually within 5–7 business days after access and scope approval.</p>
+          <a href="contact?service=focused-site-audit" class="btn">Request a Focused Audit</a>
+        </article>
+        <article class="card pricing-card">
+          <p class="blog-kicker">Audit plus implementation</p>
+          <h3>Audit + Fix Sprint — From $1,500</h3>
+          <p>Review, fixes in Shopify Liquid, HTML, CSS, or JavaScript for the agreed issues, and retesting. The final fee is based on the written scope and access provided.</p>
+          <a href="contact?service=audit-fix-sprint" class="btn">Request a Fix Sprint Quote</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Shopify cart and checkout questions</h2>
+      <details>
+        <summary>Can you fix checkout accessibility on Shopify?</summary>
+        <p>I can review the checkout journey and address issues where the store configuration allows. Available changes depend on the Shopify plan, checkout extensions, and third-party tools involved, so I confirm feasibility before quoting.</p>
+      </details>
+      <details>
+        <summary>Can you audit Shopify Plus stores?</summary>
+        <p>Yes. Shopify and Shopify Plus storefronts can be reviewed. The exact scope depends on the theme, apps, checkout setup, and the access available for the project.</p>
+      </details>
+      <details>
+        <summary>Can I start with just the cart page or drawer?</summary>
+        <p>Yes. Start with the $149 24-Hour Page Rescue for one page and one agreed task, or a $499 focused audit of one important user journey such as completing a purchase. The scope and fee are agreed before paid work begins.</p>
+      </details>
+      <details>
+        <summary>Does a Shopify accessibility audit guarantee ADA compliance?</summary>
+        <p>No. An audit and remediation project can test and address agreed WCAG criteria, but it is not legal advice or a guarantee of legal compliance. Consult qualified counsel about legal obligations.</p>
+      </details>
+    </section>
+
+    <section class="section final-cta">
+      <p class="eyebrow">Free 3-issue review</p>
+      <h2>Test Your Cart Journey First</h2>
+      <p>Send your cart or a key product page for a free three-issue review, or request a fixed-price quote for a scoped Shopify audit and fix sprint.</p>
+      <div class="hero-actions final-cta-actions">
+        <a href="/#scanForm" class="btn">Request a Free 3-Issue Review</a>
+        <a href="contact" class="btn btn-secondary">Request a Shopify Quote</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copyright">&copy; Himanshu Pandey | Web Accessibility Specialist</p>
+    <nav class="footer-navigation" aria-label="Footer links"><a href="selected-work">Anonymized Work</a><a href="agency-accessibility-support">Agency Support</a><a href="pricing">Pricing</a><a href="blog">Accessibility Blog</a><a href="wcag-contrast-checker">Free WCAG Contrast Checker</a></nav>
+    <p class="footer-social"><a href="https://www.linkedin.com/company/web-accessibility-expert/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p>
+  </footer>
+</body>
+</html>

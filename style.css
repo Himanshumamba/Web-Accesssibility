@@ -5200,3 +5200,45 @@ p {
     flex-direction: column;
   }
 }
+
+.ada-demand-letter-page .ada-barriers .cards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ada-demand-letter-page .ada-pricing .pricing-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.ada-demand-letter-page .ada-pricing .pricing-card {
+  padding: 1.4rem;
+  border-top: 3px solid #6924df;
+}
+
+.ada-demand-letter-page .ada-pricing .pricing-card h3 {
+  line-height: 1.35;
+}
+
+.ada-demand-letter-page .ada-hero .ada-legal-note {
+  max-width: 78ch;
+  margin: 1.5rem 0 0;
+  padding: 1rem 1.1rem;
+  border-left: 4px solid #6924df;
+  border-radius: 0 10px 10px 0;
+  background: #fff;
+  line-height: 1.6;
+}
+
+@media (max-width: 940px) {
+  .ada-demand-letter-page .ada-barriers .cards,
+  .ada-demand-letter-page .ada-pricing .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .ada-demand-letter-page .ada-barriers .cards,
+  .ada-demand-letter-page .ada-pricing .pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}
