@@ -4604,7 +4604,8 @@ p {
 
 .work-with-me-page .work-with-me-hero h1 {
   margin: 0.25rem 0 0.75rem;
-  font-size: clamp(2.4rem, 5vw, 3.75rem);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 1.05;
   letter-spacing: -0.035em;
 }
 
