@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>Sample Accessibility Remediation Report | Himanshu Pandey</title>
+  <meta name="description" content="An anonymized sample accessibility remediation report: Shopify keyboard and focus fixes, before-and-after screenshots, WordPress handoff, and PDF remediation.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://websiteaccessibilityfix.com/sample-report">
+  <meta property="og:title" content="Sample Accessibility Remediation Report | Himanshu Pandey">
+  <meta property="og:description" content="Anonymized examples of audit and remediation work. Client identities stay private; automated scan scores are useful signals, not proof of WCAG conformance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://websiteaccessibilityfix.com/sample-report">
+  <meta property="og:image" content="https://websiteaccessibilityfix.com/images/web_accessibility_expert.png">
+  <meta property="og:image:alt" content="Himanshu Pandey - Web Accessibility Specialist">
+  <script defer src="analytics.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261227-2">
+</head>
+
+<body class="site-page sample-report-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="brand-mark" href="/" aria-label="Himanshu Pandey, home">
+      <span class="brand-monogram" aria-hidden="true">HP</span>
+      <span class="brand-text"><strong>Himanshu Pandey</strong><span>Web Accessibility Specialist</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="selected-work">Work</a>
+      <a href="work-with-me">Work With Me</a>
+      <a href="accessibility-audit">Free Page Scan</a>
+      <a href="blog">Insights</a>
+      <a href="about">About</a>
+      <a href="contact">Contact</a>
+      <a class="nav-cta" href="https://calendly.com/hphimeshpandey/15-min-discovery-call" target="_blank" rel="noopener noreferrer">Book a Call</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section report-hero">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb-list">
+          <li><a href="/">Home</a></li>
+          <li aria-current="page">Sample accessibility remediation report</li>
+        </ol>
+      </nav>
+      <div class="report-hero-copy">
+        <p class="eyebrow">Anonymized sample report</p>
+        <h1>Sample Accessibility Remediation Report</h1>
+        <p class="section-intro">See how findings, impact, fix guidance, and retesting evidence are presented in a professional accessibility report.</p>
+        <div class="hero-actions">
+          <a href="/#scanForm" class="btn">Request a Free 3-Issue Review</a>
+          <a href="pricing" class="btn btn-secondary">View Pricing — From $149</a>
+        </div>
+      </div>
+      <aside class="report-clarity" aria-label="Report information">
+        <p><strong>What this report shows</strong></p>
+        <p>An illustrative finding format and an anonymized real-work summary.</p>
+        <p class="report-disclaimer"><strong>Important:</strong> Example findings are fictional. Automated scores are signals, not WCAG certification.</p>
+      </aside>
+      <nav class="report-contents" aria-label="Report contents">
+        <p class="report-contents-title">Report contents</p>
+        <div class="report-contents-grid">
+          <a href="#sample-findings"><span>01</span>Illustrative findings</a>
+          <a href="#case-summary"><span>02</span>Shopify case summary</a>
+          <a href="#before-after"><span>03</span>Before and after</a>
+          <a href="#more-examples"><span>04</span>More examples</a>
+          <a href="#what-you-receive"><span>05</span>What you receive</a>
+          <a href="#sample-limits"><span>06</span>Report limitations</a>
+        </div>
+      </nav>
+    </section>
+
+    <section class="section" id="sample-findings">
+      <h2>Illustrative sample findings</h2>
+      <p><strong>Example only:</strong> the table below was created to show the format of a real findings report. It imagines a fictional checkout and contact-form page. The issues, example severities, and priorities are illustrative — they are not findings, measurements, or scores from a real client website.</p>
+      <div class="report-table-wrap" tabindex="0" aria-label="Scrollable table of illustrative sample findings">
+        <table class="report-table report-table--findings">
+          <caption>Illustrative sample findings — example issues and severities, not a real client report</caption>
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Example issue</th>
+              <th scope="col">WCAG criterion</th>
+              <th scope="col">Example severity</th>
+              <th scope="col">User impact</th>
+              <th scope="col">Fix recommendation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1</th>
+              <td>Cart drawer cannot be exited with the keyboard, and focus does not return when it closes</td>
+              <td>2.1.2 No Keyboard Trap; 2.4.3 Focus Order</td>
+              <td>Critical (example)</td>
+              <td>A keyboard user cannot leave the cart or finish checkout.</td>
+              <td>Keep focus logically inside the open drawer, add Escape to close it, and return focus to the cart button on close.</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>Form field uses placeholder text only, with no programmatic label</td>
+              <td>3.3.2 Labels or Instructions; 4.1.2 Name, Role, Value</td>
+              <td>Serious (example)</td>
+              <td>A screen-reader user hears an unnamed edit field and cannot tell its purpose.</td>
+              <td>Add a persistent visible label linked to the field with <code>for</code> and <code>id</code>.</td>
+            </tr>
+            <tr>
+              <th scope="row">3</th>
+              <td>Form error is shown by a red border only and is not announced</td>
+              <td>1.4.1 Use of Color; 3.3.1 Error Identification; 4.1.3 Status Messages</td>
+              <td>Serious (example)</td>
+              <td>The user may resubmit without knowing what is wrong or where.</td>
+              <td>Identify the error in text, associate it with the field, announce it, and move focus to an error summary where appropriate.</td>
+            </tr>
+            <tr>
+              <th scope="row">4</th>
+              <td>Primary button text has low contrast (2.8:1 in this example)</td>
+              <td>1.4.3 Contrast (Minimum)</td>
+              <td>Serious (example)</td>
+              <td>A low-vision user may miss the main action, especially in hover or focus states.</td>
+              <td>Adjust text and background colours until normal text reaches at least 4.5:1, and check hover, focus, and disabled states.</td>
+            </tr>
+            <tr>
+              <th scope="row">5</th>
+              <td>Informative product image has empty alternative text</td>
+              <td>1.1.1 Non-text Content</td>
+              <td>Moderate (example)</td>
+              <td>A screen-reader user skips product information the image conveys.</td>
+              <td>Write concise alternative text describing the information or purpose. Use empty alternative text only for decoration.</td>
+            </tr>
+            <tr>
+              <th scope="row">6</th>
+              <td>Heading levels are skipped and styled <code>div</code> elements look like headings</td>
+              <td>1.3.1 Info and Relationships; 2.4.6 Headings and Labels</td>
+              <td>Moderate (example)</td>
+              <td>Heading navigation with a screen reader becomes confusing.</td>
+              <td>Use real heading elements in order, and control appearance with CSS instead of heading level.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Example fix format</h3>
+      <p>Each finding in a real report includes fix guidance a developer can implement. This is the format used for the label example above:</p>
+      <pre><code>&lt;label for="email"&gt;Email address&lt;/label&gt;
+&lt;input id="email" name="email" type="email"
+       aria-invalid="true" aria-describedby="email-error"&gt;
+&lt;p id="email-error"&gt;Enter an email address, such as name@example.com.&lt;/p&gt;</code></pre>
+    </section>
+
+    <section class="section" id="case-summary">
+      <h2>Real anonymized example: Shopify case summary</h2>
+      <p>The summary below is the anonymized example already shown on the homepage, from a Shopify storefront. For store-specific barriers in product pages, navigation, carts, and checkout, see <a href="shopify-accessibility-fixes">Shopify accessibility fixes</a>.</p>
+      <div class="report-table-wrap">
+        <table class="report-table">
+          <caption>Summary of the anonymized Shopify accessibility remediation example</caption>
+          <thead>
+            <tr>
+              <th scope="col">Stage</th>
+              <th scope="col">What happened</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Challenge</th>
+              <td>Keyboard navigation, focus behavior, and interactive controls made parts of the storefront difficult to use.</td>
+            </tr>
+            <tr>
+              <th scope="row">Work delivered</th>
+              <td>Improved keyboard interaction, visible focus, semantic HTML, ARIA, and accessible component behavior.</td>
+            </tr>
+            <tr>
+              <th scope="row">Retest</th>
+              <td>Retested the affected interaction flow while preserving the original visual design.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="before-after">
+      <h2>Before and after</h2>
+      <div class="case-study-grid">
+        <figure class="case-image-wrap">
+          <picture>
+            <source srcset="images/before.webp" type="image/webp">
+            <img src="images/before.png" alt="Website before accessibility remediation" class="audit-image" width="436" height="503" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>Before remediation</figcaption>
+        </figure>
+        <figure class="case-image-wrap">
+          <picture>
+            <source srcset="images/after.webp" type="image/webp">
+            <img src="images/after.png" alt="Website after accessibility remediation" class="audit-image" width="466" height="496" loading="lazy" decoding="async">
+          </picture>
+          <figcaption>After remediation</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="more-examples">
+      <h2>More remediation examples</h2>
+      <div class="cards mini-case-grid">
+        <article class="card mini-case-card">
+          <p class="blog-kicker">WCAG remediation</p>
+          <h3>WordPress and agency handoff</h3>
+          <p>Audit findings, code-level fixes, and handoff support for WordPress themes, plugins, forms, and keyboard interactions. See <a href="wordpress-accessibility-fixes">WordPress accessibility fixes</a>.</p>
+        </article>
+        <article class="card mini-case-card">
+          <p class="blog-kicker">Measured improvement</p>
+          <h3>Desktop and mobile accessibility gains</h3>
+          <p>A client reported accessibility rating improvements from 88 to 96 on desktop and 86 to 92 on mobile. Tool ratings are not a WCAG conformance verdict. See more in <a href="selected-work">anonymized project experience</a>.</p>
+        </article>
+        <article class="card mini-case-card">
+          <p class="blog-kicker">PDF accessibility</p>
+          <h3>Structured document remediation</h3>
+          <p>PDF structure, reading order, headings, tables, links, form fields, and navigation improved for assistive-technology users. See <a href="pdf-accessibility">PDF accessibility remediation</a>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="what-you-receive">
+      <h2>What you receive in a paid audit</h2>
+      <ul class="check-list">
+        <li>A severity-based issue register sorting every barrier by Critical, Serious, and Moderate impact.</li>
+        <li>Screenshot and video evidence showing where the barrier occurs and how it affects keyboard or screen-reader users.</li>
+        <li>Code-level fix examples tailored to your tech stack, not vague advice to “make it accessible.”</li>
+        <li>A prioritized remediation checklist and optional walkthrough call for your developers, designers, and stakeholders.</li>
+        <li>An audit completion letter documenting the agreed scope, WCAG criteria reviewed, and audit results.</li>
+        <li>Retesting of the agreed fixes, with notes on what was addressed and what remains outside the agreed scope.</li>
+      </ul>
+      <p>See the full <a href="wcag-accessibility-audit">WCAG accessibility audit service</a> and <a href="website-accessibility-remediation">website accessibility remediation service</a> for scope details.</p>
+    </section>
+
+    <section class="section" id="sample-limits">
+      <h2>What this sample does not show</h2>
+      <ul class="check-list">
+        <li>The illustrative findings table is an example format only. It is not a result, score, or finding for any real client website.</li>
+        <li>Client names, URLs, and internal audit findings stay private where confidentiality requires it.</li>
+        <li>A tool rating or automated scan score is not a WCAG conformance verdict.</li>
+        <li>An audit completion letter confirms the audit work performed for the agreed scope. It is not legal certification or a guarantee of compliance.</li>
+        <li>No automated overlay can replace fixing the underlying code and content.</li>
+      </ul>
+    </section>
+
+    <section class="section final-cta">
+      <p class="eyebrow">Free 3-issue review</p>
+      <h2>Ready to Audit or Fix Your Website?</h2>
+      <p>Share one important page for a free three-issue review, or request a fixed-price quote for a scoped audit or remediation project.</p>
+      <div class="hero-actions final-cta-actions">
+        <a href="/#scanForm" class="btn">Request a Free 3-Issue Review</a>
+        <a href="contact" class="btn btn-secondary">Request a Paid Project Quote</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-copyright">&copy; Himanshu Pandey | Web Accessibility Specialist</p>
+    <nav class="footer-navigation" aria-label="Footer links"><a href="selected-work">Anonymized Work</a><a href="agency-accessibility-support">Agency Support</a><a href="pricing">Pricing</a><a href="blog">Accessibility Blog</a><a href="wcag-contrast-checker">Free WCAG Contrast Checker</a></nav>
+    <p class="footer-social"><a href="https://www.linkedin.com/company/web-accessibility-expert/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></p>
+  </footer>
+</body>
+</html>

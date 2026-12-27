@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://websiteaccessibilityfix.com/wcag-accessibility-audit">
 <script defer src="analytics.js"></script>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261124-7">
+<link rel="stylesheet" href="style.css?v=20261227-2">
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -68,7 +68,7 @@
   }
   </script>
 </head>
-<body class="site-page">
+<body class="site-page wcag-audit-page">
   <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header">
     <a class="brand-mark" href="/" aria-label="Himanshu Pandey, home">
@@ -86,28 +86,30 @@
     </nav>
   </header>
 <main id="main">
-<section class="section">
-  <p class="eyebrow">Manual WCAG 2.2 Level A &amp; AA Testing</p>
-  <h1>Web Accessibility Audit Service</h1>
-  <p class="section-intro">I review your website against practical WCAG 2.2 Level A and AA requirements using manual keyboard, screen reader, and code-level testing—giving you a clear, prioritized report of what is failing, why it matters to real users, and exactly how your developers can fix it.</p>
-  <div class="hero-actions">
-    <a href="https://hphimes.gumroad.com/l/ilpfs?wanted=true" class="btn" target="_blank" rel="noopener noreferrer">Order 24-Hour Page Rescue ($149)</a>
-    <a href="contact" class="btn btn-secondary">Request a Full WCAG Audit</a>
-    <a href="pricing" class="btn btn-secondary">View Audit Pricing</a>
+<section class="section audit-hero">
+  <div class="audit-hero-inner">
+    <p class="eyebrow">Manual WCAG 2.2 Level A &amp; AA Testing</p>
+    <h1>Know What’s Blocking Access—and What to Fix</h1>
+    <p class="section-intro">Get a manual review of your key pages and user journeys, tested with keyboard, screen readers, and code inspection. You’ll receive prioritized findings with user impact, evidence, and practical fix guidance.</p>
+    <div class="hero-actions">
+      <a href="contact" class="btn">Request a Full WCAG Audit</a>
+      <a href="pricing" class="btn btn-secondary">View Audit Pricing</a>
+    </div>
+    <p class="audit-hero-note"><a href="https://hphimes.gumroad.com/l/ilpfs?wanted=true" target="_blank" rel="noopener noreferrer">Need a quick fix? See the 24-hour page rescue ($149)</a></p>
   </div>
 </section>
 
-<section class="section">
+<section class="section audit-overview">
   <h2>What Is a WCAG Accessibility Audit and Why Does It Matter?</h2>
   <p>A Web Content Accessibility Guidelines (WCAG) audit is a systematic evaluation of your website or web application to identify barriers that prevent people with disabilities—including blind, low-vision, deaf, motor-impaired, and neurodivergent users—from navigating, reading, and completing tasks on your site.</p>
   <p>Automated accessibility tools can flag detectable issues such as missing alternative text or low color contrast. They cannot reliably judge whether a modal traps keyboard focus, whether a screen reader announces a dynamic cart update, whether a custom dropdown works without a mouse, or whether alternative text fits the image's context.</p>
   <p>My manual WCAG 2.2 AA audit bridges that gap. If your project relates to the <strong>ADA</strong> in the United States, <strong>Section 508</strong> for government procurement, the <strong>European Accessibility Act (EAA / EN 301 549)</strong>, <strong>AODA</strong> in Canada, or UK accessibility requirements, you get an evidence-backed technical assessment built for remediation—not a generic scanner export. The legal requirements for a specific organization should be confirmed with qualified counsel.</p>
 </section>
 
-<section class="section">
+<section class="section audit-checks">
   <h2>What the Audit Checks</h2>
   <p class="section-intro">Every audit combines manual assistive technology testing with code inspection across your core templates and user journeys.</p>
-  <div class="cards">
+  <div class="cards audit-check-grid">
     <article class="card">
       <h3>Keyboard Navigation &amp; Focus</h3>
       <p>Full Tab, Shift+Tab, Enter, Space, Escape, and Arrow-key testing across navigation menus, dropdowns, modals, sliders, tabs, accordions, and forms. Checks logical focus order, visible focus indicators (WCAG 2.4.7 &amp; 2.4.11), skip links, and keyboard traps.</p>
@@ -135,9 +137,9 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section audit-process">
   <h2>My Step-by-Step Audit Process</h2>
-  <ol>
+  <ol class="audit-process-list">
     <li><strong>Scope &amp; User Journey Selection:</strong> We agree on your target standard (typically WCAG 2.2 Level AA) and select a representative sample of templates and critical flows—such as your homepage, category/service pages, product or application pages, forms, modals, and checkout.</li>
     <li><strong>Automated Baseline + Manual Testing:</strong> I run an initial automated sweep to catch obvious syntax and contrast issues, then perform deep manual testing using keyboard-only navigation, NVDA, JAWS, VoiceOver, and browser DevTools across desktop and mobile viewports.</li>
     <li><strong>Prioritized Findings Report:</strong> You receive a structured, plain-English audit report with screenshot evidence, steps to reproduce, affected URLs/components, user impact notes, and WCAG 2.2 criteria references.</li>
@@ -146,9 +148,9 @@
   </ol>
 </section>
 
-<section class="section">
+<section class="section audit-deliverables">
   <h2>What You Receive in Your Audit Deliverable</h2>
-  <div class="cards">
+  <div class="cards audit-deliverable-grid">
     <article class="card">
       <h3>Severity-Based Issue Register</h3>
       <p>A clean spreadsheet or document sorting every barrier by Critical, Serious, and Moderate impact so you can plan sprints efficiently.</p>
@@ -170,11 +172,12 @@
       <p>A dated letter documenting the agreed scope, WCAG criteria reviewed, and audit results. It confirms the audit work performed; it is not a legal certification or guarantee of compliance.</p>
     </article>
   </div>
+  <p>See <a href="sample-report">sample accessibility remediation work</a> for an anonymized before-and-after example.</p>
 </section>
 
-<section class="section">
+<section class="section audit-issues">
   <h2>Common WCAG Issues Found During Audits</h2>
-  <ul>
+  <ul class="audit-issue-list">
     <li><strong>Missing or unhelpful alt text:</strong> Informative product or diagram images with empty <code>alt=""</code>, or decorative icons read aloud as raw filenames.</li>
     <li><strong>Low color contrast:</strong> Light gray body text, muted placeholder text, or low-contrast buttons failing the 4.5:1 / 3:1 WCAG thresholds.</li>
     <li><strong>Keyboard traps &amp; missing focus rings:</strong> Outlines removed via <code>outline: none</code>, or popups/cookie banners that cannot be closed with Escape.</li>
@@ -184,13 +187,13 @@
   </ul>
 </section>
 
-<section class="section">
+<section class="section audit-platforms">
   <h2>Platforms &amp; Technologies Supported</h2>
   <p>I audit websites and web applications built on <strong>WordPress &amp; WooCommerce</strong> (including Elementor, Divi, and custom themes), <strong>Shopify &amp; Shopify Plus</strong>, <strong>Webflow</strong>, <strong>Wix</strong>, <strong>Squarespace</strong>, <strong>Magento</strong>, and custom frontend frameworks including <strong>React, Next.js, Vue, TypeScript</strong>, and static HTML/CSS/JS.</p>
   <p>Looking for agency white-label or partner support? See <a href="agency-accessibility-support">Agency Accessibility Support</a>. Need WordPress-specific help? Visit <a href="wordpress-accessibility-fixes">WordPress Accessibility Fixes</a>.</p>
 </section>
 
-<section class="section">
+<section class="section audit-faq">
   <h2>Frequently Asked Questions</h2>
   <details>
     <summary>How long does a WCAG accessibility audit take?</summary>
@@ -210,7 +213,7 @@
   </details>
 </section>
 
-<section class="section">
+<section class="section audit-related">
   <h2>Related Guides &amp; Free Tools</h2>
   <p>Start with our <a href="accessibility-checker">Free Website Accessibility Self-Check</a> or <a href="wcag-contrast-checker">Free WCAG Contrast Checker</a>. You can also read the <a href="blog/wcag-2-2-checklist-for-small-business-websites">WCAG 2.2 checklist</a>, <a href="blog/how-to-test-website-accessibility-manually">manual accessibility testing guide</a>, and <a href="blog/keyboard-navigation-accessibility-checklist">keyboard navigation checklist</a>.</p>
   <div class="hero-actions">
