@@ -1627,24 +1627,27 @@ p {
 }
 
 .homepage #services .service-grid {
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 1.2rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.homepage #services {
+  max-width: 1100px;
 }
 
 .homepage #services .service-card {
   display: flex;
-  grid-column: span 2;
   flex-direction: column;
   min-width: 0;
-  padding: 1.5rem;
+  min-height: 260px;
+  padding: 1.35rem;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
 }
 
-.homepage #services .service-card:nth-last-child(2) {
-  grid-column: 2 / span 2;
-}
-
-.homepage #services .service-card:last-child {
-  grid-column: 4 / span 2;
+.homepage #services .service-card:hover {
+  border-color: #d8cff1;
+  box-shadow: 0 12px 28px rgba(40, 38, 58, 0.09);
+  transform: translateY(-3px);
 }
 
 .homepage #services .service-card h3 {
@@ -4071,22 +4074,12 @@ p {
   margin-top: 1.5rem !important;
 }
 
-@media (max-width: 760px) {
-  .homepage #services .service-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .homepage #services .service-card:nth-last-child(2) {
-    grid-column: span 2;
-  }
-
-  .homepage #services .service-card:last-child {
-    grid-column: 2 / span 2;
-  }
-}
-
 @media (max-width: 940px) {
   .services-page .services-intro .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .homepage #services .service-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
