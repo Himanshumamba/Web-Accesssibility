@@ -465,9 +465,7 @@ input:focus-visible,
   margin: 0;
   padding: 2.25rem max(2rem, calc((100% - 1120px) / 2));
   border-bottom: 1px solid #ebe5f3;
-  background:
-    linear-gradient(135deg, rgba(105, 36, 223, 0.055), transparent 55%),
-    #f8f5fd;
+  background: #f7f6fb;
 }
 
 .sample-report-page .section h1,
@@ -927,6 +925,7 @@ section+section {
 }
 
 .agency-video-alternative {
+  box-sizing: border-box;
   width: min(100%, 860px);
   margin: 1rem auto 0;
   padding: 0.75rem 1rem;
@@ -1669,8 +1668,8 @@ p {
 }
 
 .homepage .hero.homepage-hero {
-  padding: 4.6rem 1.5rem 3.1rem;
-  background: #fff;
+  padding: 4.25rem 1.5rem 2.9rem;
+  background: #f7f6fb;
 }
 
 .homepage-hero .eyebrow {
@@ -1691,9 +1690,10 @@ p {
   max-width: 980px;
   margin: 0 auto 1.1rem;
   color: #171827;
-  font-size: clamp(2.45rem, 6.4vw, 4.65rem);
-  letter-spacing: -0.045em;
-  line-height: 1.08;
+  font-size: clamp(2.35rem, 5.5vw, 4.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
 }
 
 .homepage-hero .hero-highlight {
@@ -2648,7 +2648,7 @@ p {
   }
 
   .homepage .client-trust-section {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
   }
 
@@ -2687,8 +2687,8 @@ p {
   }
 
   .homepage-hero h1 {
-    font-size: clamp(2.35rem, 10vw, 3.5rem);
-    letter-spacing: -0.04em;
+    font-size: clamp(2.2rem, 9vw, 3.1rem);
+    letter-spacing: -0.03em;
   }
 
   .homepage-hero .hero-actions {
@@ -2725,7 +2725,7 @@ p {
   }
 
   .homepage .client-trust-section {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
     margin: 1.25rem 1rem 2rem;
     padding: 1.25rem;
@@ -3036,7 +3036,7 @@ p {
 }
 
 .site-page .blog-hero {
-  background: linear-gradient(180deg, #fbf9ff 0%, #f3edff 100%);
+  background: #f7f6fb;
 }
 
 .site-page .pagination-link.is-active {
@@ -3239,7 +3239,7 @@ p {
   padding: clamp(1.6rem, 5vw, 3.25rem);
   border: 1px solid #ece6f6;
   border-radius: 18px;
-  background: #faf8ff;
+  background: #f7f6fb;
   text-align: center;
 }
 
@@ -4074,7 +4074,7 @@ p {
   padding: clamp(2rem, 5vw, 4rem);
   border: 1px solid #e8def7;
   border-radius: 24px;
-  background: linear-gradient(135deg, #fbf9ff 0%, #f3edff 100%);
+  background: #f7f6fb;
 }
 
 .ada-page .ada-hero h1,
@@ -4597,15 +4597,16 @@ p {
   padding: clamp(2rem, 5vw, 4rem);
   border: 1px solid #e8defa;
   border-radius: 24px;
-  background: linear-gradient(135deg, #faf8ff 0%, #f3edff 100%);
+  background: #f7f6fb;
   text-align: left;
 }
 
 .work-with-me-page .work-with-me-hero h1 {
   margin: 0.25rem 0 0.75rem;
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  line-height: 1.05;
-  letter-spacing: -0.035em;
+  font-size: clamp(2.35rem, 5vw, 4.1rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
 }
 
 .work-with-me-page .work-with-me-hero .section-intro {
@@ -4935,9 +4936,7 @@ p {
   margin: 0;
   padding: clamp(3rem, 7vw, 5.75rem) clamp(1.5rem, 7vw, 7rem);
   border-bottom: 1px solid #e9e4f1;
-  background:
-    radial-gradient(ellipse at 85% 20%, rgba(105, 36, 223, 0.1), transparent 32rem),
-    linear-gradient(135deg, #f7f3fd, #fff 72%);
+  background: #f7f6fb;
 }
 
 .wcag-audit-page .audit-hero-inner {
@@ -4959,10 +4958,11 @@ p {
 .wcag-audit-page .audit-hero h1 {
   max-width: 850px;
   margin: 0 0 1rem;
-  color: #201b2e;
-  font-size: clamp(2.4rem, 5.5vw, 4.5rem);
-  line-height: 1.04;
-  letter-spacing: -0.045em;
+  color: #171827;
+  font-size: clamp(2.35rem, 5vw, 4.1rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
   text-align: left;
 }
 
@@ -5257,9 +5257,7 @@ p {
   max-width: none;
   margin: 0;
   padding: clamp(3.5rem, 8vw, 6rem) clamp(1.5rem, 7vw, 7rem);
-  background:
-    radial-gradient(ellipse at 82% 18%, rgba(105, 36, 223, 0.13), transparent 32rem),
-    linear-gradient(135deg, #f4effc, #fff 72%);
+  background: #f7f6fb;
   text-align: left;
 }
 
@@ -5284,10 +5282,11 @@ p {
 .accessibility-scan-page .tool-hero h1 {
   max-width: 850px;
   margin: 0 0 1rem;
-  color: #201b2e;
-  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
-  line-height: 1.06;
-  letter-spacing: -0.045em;
+  color: #171827;
+  font-size: clamp(2.35rem, 5vw, 4rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
   text-align: left;
 }
 
@@ -5428,7 +5427,7 @@ p {
   }
 
   .accessibility-scan-page .tool-hero h1 {
-    font-size: clamp(2.2rem, 10vw, 3rem);
+    font-size: clamp(2.1rem, 9vw, 2.8rem);
   }
 
   .accessibility-scan-page .tool-section {
