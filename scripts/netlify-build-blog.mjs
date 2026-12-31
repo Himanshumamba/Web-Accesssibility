@@ -407,12 +407,30 @@ async function writeCleanUrlRedirects() {
   const pages = (await collectHtmlPages(rootDir))
     .map((page) => page.split(path.sep).join("/"))
     .sort();
-  const rules = pages.map((page) => {
+  const cleanUrlRules = pages.map((page) => {
     const route = `/${page.replace(/\.html$/i, "")}`;
     const destination = route.replace(/\/index$/i, "/") || "/";
     return `${route}.html ${destination} 301!`;
   });
 
+  const netlifyConfig = await fs.readFile(path.join(rootDir, "netlify.toml"), "utf8");
+  const redirectBlocks = netlifyConfig.split(/^\[\[redirects\]\]\s*$/m).slice(1);
+  const redirects = redirectBlocks.map((block) => ({
+    from: block.match(/^\s*from\s*=\s*"([^"]+)"/m)?.[1],
+    to: block.match(/^\s*to\s*=\s*"([^"]+)"/m)?.[1],
+    status: block.match(/^\s*status\s*=\s*(\d+)/m)?.[1] || "301"
+  })).filter(({ from, to }) => from && to);
+  const configuredRoutes = new Set(redirects.map(({ from }) => from));
+  const legacyBlogRules = redirects
+    .filter(({ from }) => from.startsWith("/blog/") && /\.html$/i.test(from))
+    .map(({ from, to, status }) => {
+      const route = from.replace(/\.html$/i, "");
+      return { route, rule: `${route} ${to} ${status}` };
+    })
+    .filter(({ route }) => !configuredRoutes.has(route))
+    .map(({ rule }) => rule);
+
+  const rules = [...cleanUrlRules, ...legacyBlogRules];
   await fs.writeFile(path.join(rootDir, "_redirects"), `${rules.join("\n")}\n`, "utf8");
 }
 

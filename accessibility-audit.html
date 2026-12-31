@@ -14,7 +14,7 @@
   <meta property="og:url" content="https://websiteaccessibilityfix.com/accessibility-audit">
   <script defer src="analytics.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261127-1">
+  <link rel="stylesheet" href="style.css?v=20261231-1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,7 +27,7 @@
   }
   </script>
 </head>
-<body class="site-page">
+<body class="site-page accessibility-scan-page">
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <a class="brand-mark" href="/" aria-label="Himanshu Pandey, home">
@@ -46,25 +46,27 @@
   </header>
   <main id="main">
     <section class="section tool-hero">
-      <p class="eyebrow">Free automated website scan</p>
-      <h1>Find Common Accessibility Issues in One Page</h1>
-      <p>Enter a public page URL to check common WCAG 2.2, heading, image, form, link, and programmatic-label issues in a real browser.</p>
-      <p class="tool-disclosure"><strong>Important:</strong> This is an automated first pass. It cannot test every WCAG requirement, keyboard journey, screen-reader experience, visual edge case, or legal obligation.</p>
+      <div class="tool-hero-content">
+        <p class="eyebrow">Free automated website scan</p>
+        <h1>Find common accessibility issues on your website</h1>
+        <p class="tool-hero-intro">Scan one public page for common WCAG 2.2 issues and get a clear starting point for a more accessible experience.</p>
+        <p class="tool-disclosure"><strong>Know the limits:</strong> Automated scans are a first pass. They cannot verify every WCAG requirement, keyboard journey, screen-reader experience, or visual edge case.</p>
+      </div>
     </section>
 
     <section class="section tool-section" aria-labelledby="scan-title">
       <div class="tool-section-heading">
         <p class="eyebrow">Public webpage only</p>
-        <h2 id="scan-title">Scan a webpage</h2>
-        <p>Only scan pages you own or have permission to test. Login pages, private applications, and local addresses are not supported.</p>
-        <p><strong>Free limit:</strong> Three scans per IP address in each 24-hour period.</p>
+        <h2 id="scan-title">Start with a page URL</h2>
+        <p>Scan pages you own or have permission to test. Login pages, private applications, and local addresses are not supported.</p>
+        <p class="scan-limit"><strong>Free:</strong> Three scans per IP address every 24 hours.</p>
       </div>
       <form id="accessibilityScanForm" class="scan-form">
         <div class="form-group">
           <label for="scanWebsiteUrl">Website page URL</label>
           <input id="scanWebsiteUrl" name="url" type="url" required placeholder="https://example.com/page" autocomplete="url">
         </div>
-        <button id="scanSubmit" type="submit" class="btn">Run Free Accessibility Scan</button>
+        <button id="scanSubmit" type="submit" class="btn">Run free scan</button>
       </form>
       <div id="scanStatus" class="scan-message" role="status" aria-live="polite" aria-atomic="true" hidden></div>
       <div id="scanResults" class="tool-results" aria-live="polite" aria-atomic="true" hidden></div>
@@ -201,14 +203,14 @@
 
         const requestLink = document.createElement("a");
         requestLink.className = "btn";
-        requestLink.href = "contact.html";
+        requestLink.href = "contact";
         requestLink.textContent = "Request a Manual Accessibility Review";
         results.append(requestLink);
       } catch (error) {
         showStatus(error.message, "is-error");
       } finally {
         submit.disabled = false;
-        submit.textContent = "Run Free Accessibility Scan";
+        submit.textContent = "Run free scan";
       }
     });
   </script>
